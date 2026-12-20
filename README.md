@@ -12,10 +12,10 @@ Website statis untuk katalog dan informasi cabang De Koeta Radja. Harga berasal 
 - `index.html`, `assets/`, `products/<id>/index.html`: website siap deploy dengan filter, pencarian, dan halaman produk terpisah.
 
 ## Deploy
-1. Ekstrak paket. Upload **isi di dalam folder dkr-web**, bukan file ZIP, ke branch main repository `southeastasiapartner/dekoetaradja`.
+1. Ekstrak paket. Upload **isi di dalam folder dkr-web**, bukan file ZIP, ke branch main repository `dekoetaradja/dekoetaradja`.
 2. Di Cloudflare Dashboard > Workers & Pages, buat project Pages dan import repository GitHub tersebut. Gunakan preset None, tidak perlu build command, output directory root repository (atau gunakan Direct Upload untuk folder website).
 3. URL deployment baru akan tersedia setelah deploy berhasil. Detail menu menggunakan route `products/<id>/`. Ganti kolom link pada katalog Meta dengan base URL deployment + detail_path setelah menguji URL.
-4. Jangan masukkan ID tracking, password atau token API ke master publik. Jika menggunakan GTM, buat container tipe Web dan pasang snippet resmi pada semua halaman. Script assets/app.js sudah menyiapkan dataLayer event view_item, click_grabfood, click_gofood, click_shopeefood, dan click_whatsapp. Belum ada GTM ataupun Meta Pixel yang terpasang. Klik kanal eksternal bukan bukti transaksi.
+4. Jangan masukkan ID tracking, password atau token API ke master publik. Jika menggunakan GTM, buat container tipe Web dan pasang snippet resmi pada semua halaman. Script assets/app.js sudah menyiapkan dataLayer event view_item, click_grabfood, click_gofood, click_shopeefood, dan click_whatsapp. Meta Pixel ID 2244125246316496 terpasang di setiap halaman untuk event PageView. GTM belum terpasang. Uji event di Meta Events Manager setelah deployment. Klik kanal eksternal bukan bukti transaksi.
 
 ## Kontrol kualitas
 - Tautan GrabFood per item adalah penanda teks pada halaman menu; sebagian item hanya memiliki tautan restoran.
