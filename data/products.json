@@ -1,0 +1,5097 @@
+[
+  {
+    "id": "NGA-001",
+    "sku": "NGA-001",
+    "title": "Nasi Goreng Aceh Telur",
+    "category": "Nasi Goreng Aceh",
+    "description": "Nasi goreng bumbu rempah Aceh autentik dengan telur gurih yang menghangatkan.",
+    "price_idr": 32000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Nasi Goreng Telur",
+      "price_idr": 32000,
+      "description": "Nasi goreng bumbu rempah Aceh autentik dengan telur gurih yang menghangatkan."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Nasi%20Goreng%20%2D%20Telur",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/nga-001/",
+    "local_image_path": null
+  },
+  {
+    "id": "NGA-002",
+    "sku": "NGA-002",
+    "title": "Nasi Goreng Aceh Daging",
+    "category": "Nasi Goreng Aceh",
+    "description": "Paduan nasi goreng rempah medok dengan potongan daging sapi empuk.",
+    "price_idr": 40000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Nasi Goreng Daging",
+      "price_idr": 40000,
+      "description": "Paduan nasi goreng rempah medok dengan potongan daging sapi empuk."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Nasi%20Goreng%20%2D%20Daging",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/nga-002/",
+    "local_image_path": null
+  },
+  {
+    "id": "NGA-003",
+    "sku": "NGA-003",
+    "title": "Nasi Goreng Aceh Udang",
+    "category": "Nasi Goreng Aceh",
+    "description": "Perpaduan nasi goreng bumbu Aceh dan manisnya udang segar pilihan.",
+    "price_idr": 42000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Nasi Goreng Udang",
+      "price_idr": 42000,
+      "description": "Perpaduan nasi goreng bumbu Aceh dan manisnya udang segar pilihan."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Nasi%20Goreng%20%2D%20Udang",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/nga-003/",
+    "local_image_path": null
+  },
+  {
+    "id": "NGA-004",
+    "sku": "NGA-004",
+    "title": "Nasi Goreng Aceh Cumi",
+    "category": "Nasi Goreng Aceh",
+    "description": "Sajian nasi goreng hangat dengan potongan cumi kenyal nan menggugah selera.",
+    "price_idr": 42000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Nasi Goreng Cumi",
+      "price_idr": 42000,
+      "description": "Sajian nasi goreng hangat dengan potongan cumi kenyal nan menggugah selera."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Nasi%20Goreng%20%2D%20Cumi",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/nga-004/",
+    "local_image_path": null
+  },
+  {
+    "id": "NGA-005",
+    "sku": "NGA-005",
+    "title": "Nasi Goreng Aceh Seafood",
+    "category": "Nasi Goreng Aceh",
+    "description": "Kesegaran laut dari udang dan cumi menyatu meriah dalam nasi goreng rempah.",
+    "price_idr": 47000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Nasi Goreng Seafood",
+      "price_idr": 47000,
+      "description": "Kesegaran laut dari udang dan cumi menyatu meriah dalam nasi goreng rempah."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/ym1T1ZvQ/Nasi-Goreng-Seafood.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Nasi%20Goreng%20%2D%20Seafood",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/nga-005/",
+    "local_image_path": null
+  },
+  {
+    "id": "NGA-006",
+    "sku": "NGA-006",
+    "title": "Nasi Goreng Aceh Special",
+    "category": "Nasi Goreng Aceh",
+    "description": "Sajian paling istimewa dan komplit dengan daging, telur, cumi, dan udang.",
+    "price_idr": 52000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Nasi Goreng Special",
+      "price_idr": 52000,
+      "description": "Sajian paling istimewa dan komplit dengan daging, telur, cumi, dan udang."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Nasi%20Goreng%20%2D%20Special",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/nga-006/",
+    "local_image_path": null
+  },
+  {
+    "id": "NGA-007",
+    "sku": "NGA-007",
+    "title": "Nasi Goreng Aceh Selimut",
+    "category": "Nasi Goreng Aceh",
+    "description": "Nasi goreng berempah khas Aceh yang memanjakan lidah di balik selimut telur dadar.",
+    "price_idr": 57000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Nasi Goreng Selimut",
+      "price_idr": 57000,
+      "description": "Nasi goreng berempah khas Aceh yang memanjakan lidah di balik selimut telur dadar."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/vRxhwrx/Nasi-Goreng-Aceh-Selimut.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/nga-007/",
+    "local_image_path": null
+  },
+  {
+    "id": "NGK-001",
+    "sku": "NGK-001",
+    "title": "Nasi Goreng Kampung Telur",
+    "category": "Nasi Goreng Kampung",
+    "description": "Cita rasa nasi goreng rumahan bertabur kehangatan dengan paduan telur.",
+    "price_idr": 35000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Nasi Goreng Kampung Telur",
+      "price_idr": 35000,
+      "description": "Cita rasa nasi goreng rumahan bertabur kehangatan dengan paduan telur."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/whrZjHym/Nasi-Goreng-Kampung-Telur.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Nasi%20Goreng%20Kampung%20%2D%20Telur",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ngk-001/",
+    "local_image_path": null
+  },
+  {
+    "id": "NGK-002",
+    "sku": "NGK-002",
+    "title": "Nasi Goreng Kampung Daging",
+    "category": "Nasi Goreng Kampung",
+    "description": "Nasi goreng klasik yang memeluk hangat potongan daging sapi lembut.",
+    "price_idr": 42000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Nasi Goreng Kampung Daging",
+      "price_idr": 42000,
+      "description": "Nasi goreng klasik yang memeluk hangat potongan daging sapi lembut."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/whrZjHym/Nasi-Goreng-Kampung-Telur.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Nasi%20Goreng%20Kampung%20%2D%20Daging",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ngk-002/",
+    "local_image_path": null
+  },
+  {
+    "id": "NGK-003",
+    "sku": "NGK-003",
+    "title": "Nasi Goreng Kampung Udang",
+    "category": "Nasi Goreng Kampung",
+    "description": "Nasi goreng gaya kampung nan gurih berpadu dengan udang segar.",
+    "price_idr": 42000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Nasi Goreng Kampung Udang",
+      "price_idr": 42000,
+      "description": "Nasi goreng gaya kampung nan gurih berpadu dengan udang segar."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/whrZjHym/Nasi-Goreng-Kampung-Telur.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Nasi%20Goreng%20Kampung%20%2D%20Udang",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ngk-003/",
+    "local_image_path": null
+  },
+  {
+    "id": "NGK-004",
+    "sku": "NGK-004",
+    "title": "Nasi Goreng Kampung Cumi",
+    "category": "Nasi Goreng Kampung",
+    "description": "Kenyalnya cumi berbalut bumbu nasi goreng rumahan yang akrab di lidah.",
+    "price_idr": 42000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Nasi Goreng Kampung Cumi",
+      "price_idr": 42000,
+      "description": "Kenyalnya cumi berbalut bumbu nasi goreng rumahan yang akrab di lidah."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/whrZjHym/Nasi-Goreng-Kampung-Telur.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Nasi%20Goreng%20Kampung%20%2D%20Cumi",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ngk-004/",
+    "local_image_path": null
+  },
+  {
+    "id": "NGK-005",
+    "sku": "NGK-005",
+    "title": "Nasi Goreng Kampung Seafood",
+    "category": "Nasi Goreng Kampung",
+    "description": "Nikmati kehangatan nasi goreng kampung dengan meriahnya hasil laut segar.",
+    "price_idr": 50000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Nasi Goreng Kampung Seafood",
+      "price_idr": 50000,
+      "description": "Nikmati kehangatan nasi goreng kampung dengan meriahnya hasil laut segar."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/whrZjHym/Nasi-Goreng-Kampung-Telur.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Nasi%20Goreng%20Kampung%20%2D%20Seafood",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ngk-005/",
+    "local_image_path": null
+  },
+  {
+    "id": "NGK-006",
+    "sku": "NGK-006",
+    "title": "Nasi Goreng Kampung Special",
+    "category": "Nasi Goreng Kampung",
+    "description": "Porsi paripurna nasi goreng klasik dengan isian komplit yang mengenyangkan.",
+    "price_idr": 54000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Nasi Goreng Kampung Special",
+      "price_idr": 54000,
+      "description": "Porsi paripurna nasi goreng klasik dengan isian komplit yang mengenyangkan."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/whrZjHym/Nasi-Goreng-Kampung-Telur.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Nasi%20Goreng%20Kampung%20%2D%20Special",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ngk-006/",
+    "local_image_path": null
+  },
+  {
+    "id": "NGM-001",
+    "sku": "NGM-001",
+    "title": "Nasi Goreng Mamak Telur",
+    "category": "Nasi Goreng Mamak",
+    "description": "Harmoni bumbu gurih khas kedai Melayu yang disajikan hangat dengan telur.",
+    "price_idr": 30000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Nasi Goreng Mamak Telur",
+      "price_idr": 30000,
+      "description": "Harmoni bumbu gurih khas kedai Melayu yang disajikan hangat dengan telur."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/MDQKRHb7/Nasi-Goreng-Mamak-Cumi.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Nasi%20Goreng%20Mamak%20Telur",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ngm-001/",
+    "local_image_path": null
+  },
+  {
+    "id": "NGM-002",
+    "sku": "NGM-002",
+    "title": "Nasi Goreng Mamak Daging",
+    "category": "Nasi Goreng Mamak",
+    "description": "Nasi goreng Mamak dengan sentuhan daging sapi untuk melengkapi hari Anda.",
+    "price_idr": 38000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Nasi Goreng Mamak Daging",
+      "price_idr": 38000,
+      "description": "Nasi goreng Mamak dengan sentuhan daging sapi untuk melengkapi hari Anda."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/MDQKRHb7/Nasi-Goreng-Mamak-Cumi.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Nasi%20Goreng%20Mamak%20Daging",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ngm-002/",
+    "local_image_path": null
+  },
+  {
+    "id": "NGM-003",
+    "sku": "NGM-003",
+    "title": "Nasi Goreng Mamak Udang",
+    "category": "Nasi Goreng Mamak",
+    "description": "Sedapnya bumbu Mamak berpadu dengan manisnya udang pilihan yang lezat.",
+    "price_idr": 40000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Nasi Goreng Mamak Udang",
+      "price_idr": 40000,
+      "description": "Sedapnya bumbu Mamak berpadu dengan manisnya udang pilihan yang lezat."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/MDQKRHb7/Nasi-Goreng-Mamak-Cumi.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Nasi%20Goreng%20Mamak%20Udang",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ngm-003/",
+    "local_image_path": null
+  },
+  {
+    "id": "NGM-004",
+    "sku": "NGM-004",
+    "title": "Nasi Goreng Mamak Cumi",
+    "category": "Nasi Goreng Mamak",
+    "description": "Nasi goreng gurih bergaya Mamak dengan cumi yang pas di setiap suapan.",
+    "price_idr": 40000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Nasi Goreng Mamak Cumi",
+      "price_idr": 40000,
+      "description": "Nasi goreng gurih bergaya Mamak dengan cumi yang pas di setiap suapan."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/MDQKRHb7/Nasi-Goreng-Mamak-Cumi.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Nasi%20Goreng%20Mamak%20Cumi",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ngm-004/",
+    "local_image_path": null
+  },
+  {
+    "id": "NGM-005",
+    "sku": "NGM-005",
+    "title": "Nasi Goreng Mamak Seafood",
+    "category": "Nasi Goreng Mamak",
+    "description": "Perpaduan rasa otentik bumbu Mamak dan aneka boga bahari yang segar.",
+    "price_idr": 45000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Nasi Goreng Mamak Seafood",
+      "price_idr": 45000,
+      "description": "Perpaduan rasa otentik bumbu Mamak dan aneka boga bahari yang segar."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/MDQKRHb7/Nasi-Goreng-Mamak-Cumi.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Nasi%20Goreng%20Mamak%20Seafood",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ngm-005/",
+    "local_image_path": null
+  },
+  {
+    "id": "NGM-006",
+    "sku": "NGM-006",
+    "title": "Nasi Goreng Mamak Special",
+    "category": "Nasi Goreng Mamak",
+    "description": "Kenikmatan lengkap bumbu rempah Mamak dengan isian melimpah ruah.",
+    "price_idr": 50000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Nasi Goreng Mamak Special",
+      "price_idr": 50000,
+      "description": "Kenikmatan lengkap bumbu rempah Mamak dengan isian melimpah ruah."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/MDQKRHb7/Nasi-Goreng-Mamak-Cumi.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Nasi%20Goreng%20Mamak%20Spesial",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ngm-006/",
+    "local_image_path": null
+  },
+  {
+    "id": "NGH-001",
+    "sku": "NGH-001",
+    "title": "Nasi Gurih Aceh Biasa",
+    "category": "Nasi Gurih Aceh",
+    "description": "Nasi bersantan wangi rempah dengan pelukan hangat telur dan teri kacang.",
+    "price_idr": 27000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Nasi Gurih Biasa",
+      "price_idr": 27000,
+      "description": "Nasi bersantan wangi rempah dengan pelukan hangat telur dan teri kacang."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/8Dsrtfcf/Nasi-Gurih-Biasa.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Nasi%20Gurih%20Biasa",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ngh-001/",
+    "local_image_path": null
+  },
+  {
+    "id": "NGH-002",
+    "sku": "NGH-002",
+    "title": "Nasi Gurih Aceh Telur Balado",
+    "category": "Nasi Gurih Aceh",
+    "description": "Nasi gurih autentik yang disajikan dengan telur balado pedas manis pelengkap selera.",
+    "price_idr": 34000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Nasi Gurih Telur Balado",
+      "price_idr": 34000,
+      "description": "Nasi gurih autentik yang disajikan dengan telur balado pedas manis pelengkap selera."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Nasi%20Gurih%20Telur%20Balado",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ngh-002/",
+    "local_image_path": null
+  },
+  {
+    "id": "NGH-003",
+    "sku": "NGH-003",
+    "title": "Nasi Gurih Aceh Ayam Kari",
+    "category": "Nasi Gurih Aceh",
+    "description": "Aroma nasi gurih yang menyatu sempurna dengan kuah kari ayam berempah.",
+    "price_idr": 42000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Nasi Gurih Ayam Kari",
+      "price_idr": 42000,
+      "description": "Aroma nasi gurih yang menyatu sempurna dengan kuah kari ayam berempah."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/393nhb7Y/Nasi-Gurih-Ayam-Kari.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Nasi%20Gurih%20Ayam%20Kari",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ngh-003/",
+    "local_image_path": null
+  },
+  {
+    "id": "NGH-004",
+    "sku": "NGH-004",
+    "title": "Nasi Gurih Aceh Rendang",
+    "category": "Nasi Gurih Aceh",
+    "description": "Suguhan nasi gurih tradisional bersama potongan daging rendang yang lumer di mulut.",
+    "price_idr": 42000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Nasi Gurih Rendang",
+      "price_idr": 42000,
+      "description": "Suguhan nasi gurih tradisional bersama potongan daging rendang yang lumer di mulut."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/nq3cdBK5/Nasi-Gurih-Rendang-1.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Nasi%20Gurih%20Rendang",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ngh-004/",
+    "local_image_path": null
+  },
+  {
+    "id": "NGH-005",
+    "sku": "NGH-005",
+    "title": "Nasi Gurih Aceh Tongkol Lado",
+    "category": "Nasi Gurih Aceh",
+    "description": "Nasi gurih santan dengan lauk ikan tongkol bumbu lado yang pedas menggugah.",
+    "price_idr": 42000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Nasi Gurih Tongkol Lado",
+      "price_idr": 42000,
+      "description": "Nasi gurih santan dengan lauk ikan tongkol bumbu lado yang pedas menggugah."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/bgqn96t7/Nasi-Gurih-Tongkolado-1.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Nasi%20Gurih%20Tongkol%20Lado",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ngh-005/",
+    "local_image_path": null
+  },
+  {
+    "id": "NGH-006",
+    "sku": "NGH-006",
+    "title": "Nasi Gurih Aceh Keumamah / Ikan Kayu",
+    "category": "Nasi Gurih Aceh",
+    "description": "Menyantap nasi gurih berdampingan dengan ikan keumamah khas indatu Aceh.",
+    "price_idr": 42000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Nasi Gurih Keumamah/Ikan Kayu",
+      "price_idr": 42000,
+      "description": "Menyantap nasi gurih berdampingan dengan ikan keumamah khas indatu Aceh."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/jZbvnCrz/Nasi-Gurih-Keumamah-1.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Nasi%20Gurih%20Keumamah%2FIkan%20Kayu",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ngh-006/",
+    "local_image_path": null
+  },
+  {
+    "id": "NGH-007",
+    "sku": "NGH-007",
+    "title": "Nasi Gurih Aceh Udang",
+    "category": "Nasi Gurih Aceh",
+    "description": "Nasi gurih resep warisan bersanding dengan udang segar pilihan.",
+    "price_idr": 42000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Nasi Gurih Udang",
+      "price_idr": 42000,
+      "description": "Nasi gurih resep warisan bersanding dengan udang segar pilihan."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/QSMRCxy/NASI-GURIH-UDANG-1.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Nasi%20Gurih%20Udang",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ngh-007/",
+    "local_image_path": null
+  },
+  {
+    "id": "NGH-008",
+    "sku": "NGH-008",
+    "title": "Nasi Gurih Aceh Bebek",
+    "category": "Nasi Gurih Aceh",
+    "description": "Kombinasi mewah nasi gurih hangat dengan kelezatan daging bebek spesial.",
+    "price_idr": 52000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Nasi Gurih Bebek",
+      "price_idr": 52000,
+      "description": "Kombinasi mewah nasi gurih hangat dengan kelezatan daging bebek spesial."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/k6z3cQyt/Nasi-Gurih-Bebek.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Nasi%20Gurih%20Bebek",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ngh-008/",
+    "local_image_path": null
+  },
+  {
+    "id": "MIA-001",
+    "sku": "MIA-001",
+    "title": "Mie Aceh Telur",
+    "category": "Mie Aceh",
+    "description": "Mie kuning tebal khas Aceh dengan bumbu medok yang dipadukan bersama telur gurih.",
+    "price_idr": 32000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Mie Aceh Telur",
+      "price_idr": 32000,
+      "description": "Mie kuning tebal khas Aceh dengan bumbu medok yang dipadukan bersama telur gurih."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/wFDpdwm5/Mie-Aceh-Telur.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Mie%20Aceh%20Telur",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/mia-001/",
+    "local_image_path": null
+  },
+  {
+    "id": "MIA-002",
+    "sku": "MIA-002",
+    "title": "Mie Aceh Daging",
+    "category": "Mie Aceh",
+    "description": "Kehangatan rempah kuah/tumis mie Aceh berpadu potongan daging sapi empuk.",
+    "price_idr": 40000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Mie Aceh Daging",
+      "price_idr": 40000,
+      "description": "Kehangatan rempah kuah/tumis mie Aceh berpadu potongan daging sapi empuk."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/wFDpdwm5/Mie-Aceh-Telur.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Mie%20Aceh%20Daging",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/mia-002/",
+    "local_image_path": null
+  },
+  {
+    "id": "MIA-003",
+    "sku": "MIA-003",
+    "title": "Mie Aceh Udang",
+    "category": "Mie Aceh",
+    "description": "Racikan mie Aceh kenyal berselimut bumbu kaya rasa dan udang manis segar.",
+    "price_idr": 42000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Mie Aceh Udang",
+      "price_idr": 42000,
+      "description": "Racikan mie Aceh kenyal berselimut bumbu kaya rasa dan udang manis segar."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/wFDpdwm5/Mie-Aceh-Telur.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Mie%20Aceh%20Udang",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/mia-003/",
+    "local_image_path": null
+  },
+  {
+    "id": "MIA-004",
+    "sku": "MIA-004",
+    "title": "Mie Aceh Cumi",
+    "category": "Mie Aceh",
+    "description": "Sepiring mie Aceh berempah hangat dengan potongan cumi kenyal nan menggoda.",
+    "price_idr": 42000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Mie Aceh Cumi",
+      "price_idr": 42000,
+      "description": "Sepiring mie Aceh berempah hangat dengan potongan cumi kenyal nan menggoda."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/wFDpdwm5/Mie-Aceh-Telur.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Mie%20Aceh%20Cumi",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/mia-004/",
+    "local_image_path": null
+  },
+  {
+    "id": "MIA-005",
+    "sku": "MIA-005",
+    "title": "Mie Aceh Seafood",
+    "category": "Mie Aceh",
+    "description": "Kekayaan hasil laut menyatu dalam mie kuning tebal berbalut bumbu pesisir Aceh.",
+    "price_idr": 47000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Mie Aceh Seafood",
+      "price_idr": 47000,
+      "description": "Kekayaan hasil laut menyatu dalam mie kuning tebal berbalut bumbu pesisir Aceh."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/wFDpdwm5/Mie-Aceh-Telur.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Mie%20Aceh%20Seafood",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/mia-005/",
+    "local_image_path": null
+  },
+  {
+    "id": "MIA-006",
+    "sku": "MIA-006",
+    "title": "Mie Aceh Special",
+    "category": "Mie Aceh",
+    "description": "Sajian mie Aceh paripurna dengan isian daging, cumi, udang, dan telur berlimpah.",
+    "price_idr": 52000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Mie Aceh Special",
+      "price_idr": 52000,
+      "description": "Sajian mie Aceh paripurna dengan isian daging, cumi, udang, dan telur berlimpah."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/wFDpdwm5/Mie-Aceh-Telur.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Mie%20Aceh%20Special",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/mia-006/",
+    "local_image_path": null
+  },
+  {
+    "id": "BGA-001",
+    "sku": "BGA-001",
+    "title": "Bihun Goreng Aceh Telur",
+    "category": "Bihun Goreng Aceh",
+    "description": "Helai bihun lembut yang meresap bumbu rempah Aceh, disajikan dobel telur.",
+    "price_idr": 30000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Bihun Goreng Telur",
+      "price_idr": 30000,
+      "description": "Helai bihun lembut yang meresap bumbu rempah Aceh, disajikan dobel telur."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/B2HrVxWY/Bihun-Goreng-Udang.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Bihun%20Goreng%20%2D%20Telur",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/bga-001/",
+    "local_image_path": null
+  },
+  {
+    "id": "BGA-002",
+    "sku": "BGA-002",
+    "title": "Bihun Goreng Aceh Daging",
+    "category": "Bihun Goreng Aceh",
+    "description": "Kenikmatan bihun rempah Aceh yang dihiasi potongan daging sapi kaya rasa.",
+    "price_idr": 38000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Bihun Goreng Daging",
+      "price_idr": 38000,
+      "description": "Kenikmatan bihun rempah Aceh yang dihiasi potongan daging sapi kaya rasa."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/B2HrVxWY/Bihun-Goreng-Udang.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Bihun%20Goreng%20%2D%20Daging",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/bga-002/",
+    "local_image_path": null
+  },
+  {
+    "id": "BGA-003",
+    "sku": "BGA-003",
+    "title": "Bihun Goreng Aceh Udang",
+    "category": "Bihun Goreng Aceh",
+    "description": "Tumisan bihun berempah sedap dengan topping udang yang manis dan segar.",
+    "price_idr": 40000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Bihun Goreng Udang",
+      "price_idr": 40000,
+      "description": "Tumisan bihun berempah sedap dengan topping udang yang manis dan segar."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/B2HrVxWY/Bihun-Goreng-Udang.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Bihun%20Goreng%20%2D%20Udang",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/bga-003/",
+    "local_image_path": null
+  },
+  {
+    "id": "BGA-004",
+    "sku": "BGA-004",
+    "title": "Bihun Goreng Aceh Cumi",
+    "category": "Bihun Goreng Aceh",
+    "description": "Bihun lembut berbalut bumbu medok Aceh dan cumi kenyal pemanja lidah.",
+    "price_idr": 40000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Bihun Goreng Cumi",
+      "price_idr": 40000,
+      "description": "Bihun lembut berbalut bumbu medok Aceh dan cumi kenyal pemanja lidah."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/B2HrVxWY/Bihun-Goreng-Udang.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Bihun%20Goreng%20%2D%20Cumi",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/bga-004/",
+    "local_image_path": null
+  },
+  {
+    "id": "BGA-005",
+    "sku": "BGA-005",
+    "title": "Bihun Goreng Aceh Seafood",
+    "category": "Bihun Goreng Aceh",
+    "description": "Pesta rasa boga bahari di atas sepiring bihun goreng rempah yang melegakan.",
+    "price_idr": 45000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Bihun Goreng Seafood",
+      "price_idr": 45000,
+      "description": "Pesta rasa boga bahari di atas sepiring bihun goreng rempah yang melegakan."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/B2HrVxWY/Bihun-Goreng-Udang.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Bihun%20Goreng%20%2D%20Seafood",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/bga-005/",
+    "local_image_path": null
+  },
+  {
+    "id": "BGA-006",
+    "sku": "BGA-006",
+    "title": "Bihun Goreng Aceh Special",
+    "category": "Bihun Goreng Aceh",
+    "description": "Sajian bihun dengan topping terlengkap untuk menemani waktu makan Anda.",
+    "price_idr": 50000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Bihun Goreng Special",
+      "price_idr": 50000,
+      "description": "Sajian bihun dengan topping terlengkap untuk menemani waktu makan Anda."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/B2HrVxWY/Bihun-Goreng-Udang.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Bihun%20Goreng%20%2D%20Special",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/bga-006/",
+    "local_image_path": null
+  },
+  {
+    "id": "KGA-001",
+    "sku": "KGA-001",
+    "title": "Kwetiau Goreng Aceh Telur",
+    "category": "Kwetiau Goreng Aceh",
+    "description": "Kwetiau pipih dan kenyal berpadu sempurna dengan rempah Aceh dan telur.",
+    "price_idr": 30000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Kwetiau Goreng Telur",
+      "price_idr": 30000,
+      "description": "Kwetiau pipih dan kenyal berpadu sempurna dengan rempah Aceh dan telur."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/cX7gM6Sq/Kwetiau-Goreng-Daging.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Kwetiau%20Goreng%20Telur",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/kga-001/",
+    "local_image_path": null
+  },
+  {
+    "id": "KGA-002",
+    "sku": "KGA-002",
+    "title": "Kwetiau Goreng Aceh Daging",
+    "category": "Kwetiau Goreng Aceh",
+    "description": "Gurihnya tumisan kwetiau dengan bumbu Aceh yang meresap ke dalam irisan daging.",
+    "price_idr": 38000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Kwetiau Goreng Daging",
+      "price_idr": 38000,
+      "description": "Gurihnya tumisan kwetiau dengan bumbu Aceh yang meresap ke dalam irisan daging."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/cX7gM6Sq/Kwetiau-Goreng-Daging.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Kwetiau%20Goreng%20Daging",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/kga-002/",
+    "local_image_path": null
+  },
+  {
+    "id": "KGA-003",
+    "sku": "KGA-003",
+    "title": "Kwetiau Goreng Aceh Udang",
+    "category": "Kwetiau Goreng Aceh",
+    "description": "Sensasi lembut kwetiau, bumbu rempah hangat, dan udang segar dalam satu suapan.",
+    "price_idr": 40000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Kwetiau Goreng Udang",
+      "price_idr": 40000,
+      "description": "Sensasi lembut kwetiau, bumbu rempah hangat, dan udang segar dalam satu suapan."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/cX7gM6Sq/Kwetiau-Goreng-Daging.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Kwetiau%20Goreng%20Udang",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/kga-003/",
+    "local_image_path": null
+  },
+  {
+    "id": "KGA-004",
+    "sku": "KGA-004",
+    "title": "Kwetiau Goreng Aceh Cumi",
+    "category": "Kwetiau Goreng Aceh",
+    "description": "Kwetiau ala Tanah Rencong yang berpadu dengan potongan cumi lezat.",
+    "price_idr": 40000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Kwetiau Goreng Cumi",
+      "price_idr": 40000,
+      "description": "Kwetiau ala Tanah Rencong yang berpadu dengan potongan cumi lezat."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/cX7gM6Sq/Kwetiau-Goreng-Daging.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Kwetiau%20Goreng%20Cumi",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/kga-004/",
+    "local_image_path": null
+  },
+  {
+    "id": "KGA-005",
+    "sku": "KGA-005",
+    "title": "Kwetiau Goreng Aceh Seafood",
+    "category": "Kwetiau Goreng Aceh",
+    "description": "Kemeriahan aneka seafood yang ditumis harum berasap bersama kwetiau kenyal.",
+    "price_idr": 45000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Kwetiau Goreng Seafood",
+      "price_idr": 45000,
+      "description": "Kemeriahan aneka seafood yang ditumis harum berasap bersama kwetiau kenyal."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/cX7gM6Sq/Kwetiau-Goreng-Daging.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Kwetiau%20Goreng%20Seafood",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/kga-005/",
+    "local_image_path": null
+  },
+  {
+    "id": "KGA-006",
+    "sku": "KGA-006",
+    "title": "Kwetiau Goreng Aceh Special",
+    "category": "Kwetiau Goreng Aceh",
+    "description": "Sajian kwetiau berempah penuh kemewahan topping daging dan aneka seafood.",
+    "price_idr": 50000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Kwetiau Goreng Special",
+      "price_idr": 50000,
+      "description": "Sajian kwetiau berempah penuh kemewahan topping daging dan aneka seafood."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/cX7gM6Sq/Kwetiau-Goreng-Daging.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Kwetiau%20Goreng%20Spesial",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/kga-006/",
+    "local_image_path": null
+  },
+  {
+    "id": "IBA-001",
+    "sku": "IBA-001",
+    "title": "Indomie Bumbu Aceh Telur",
+    "category": "Indomie Bumbu Aceh",
+    "description": "Mi instan favorit yang naik kelas lewat pelukan bumbu Aceh yang hangat berempah.",
+    "price_idr": 30000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Indomie Telur",
+      "price_idr": 30000,
+      "description": "Mi instan favorit yang naik kelas lewat pelukan bumbu Aceh yang hangat berempah."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/XxxFrDGD/Indomie-Aceh-Cumi.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Indomie%20Aceh%20Telur",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/iba-001/",
+    "local_image_path": null
+  },
+  {
+    "id": "IBA-002",
+    "sku": "IBA-002",
+    "title": "Indomie Bumbu Aceh Daging",
+    "category": "Indomie Bumbu Aceh",
+    "description": "Kenikmatan indomie bumbu medok dengan tambahan daging sapi pelepas lapar.",
+    "price_idr": 36000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Indomie Daging",
+      "price_idr": 36000,
+      "description": "Kenikmatan indomie bumbu medok dengan tambahan daging sapi pelepas lapar."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/XxxFrDGD/Indomie-Aceh-Cumi.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Indomie%20Aceh%20Daging",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/iba-002/",
+    "local_image_path": null
+  },
+  {
+    "id": "IBA-003",
+    "sku": "IBA-003",
+    "title": "Indomie Bumbu Aceh Udang",
+    "category": "Indomie Bumbu Aceh",
+    "description": "Sajian indomie bumbu rempah Aceh dengan tambahan udang manis yang menggoda.",
+    "price_idr": 39000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Indomie Udang",
+      "price_idr": 39000,
+      "description": "Sajian indomie bumbu rempah Aceh dengan tambahan udang manis yang menggoda."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/XxxFrDGD/Indomie-Aceh-Cumi.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Indomie%20Aceh%20Udang",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/iba-003/",
+    "local_image_path": null
+  },
+  {
+    "id": "IBA-004",
+    "sku": "IBA-004",
+    "title": "Indomie Bumbu Aceh Cumi",
+    "category": "Indomie Bumbu Aceh",
+    "description": "Indomie sedap berkuah atau goreng yang disajikan dengan potongan cumi kenyal.",
+    "price_idr": 39000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Indomie Cumi",
+      "price_idr": 39000,
+      "description": "Indomie sedap berkuah atau goreng yang disajikan dengan potongan cumi kenyal."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/XxxFrDGD/Indomie-Aceh-Cumi.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Indomie%20Aceh%20Cumi",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/iba-004/",
+    "local_image_path": null
+  },
+  {
+    "id": "IBA-005",
+    "sku": "IBA-005",
+    "title": "Indomie Bumbu Aceh Seafood",
+    "category": "Indomie Bumbu Aceh",
+    "description": "Indomie istimewa bercita rasa rempah pesisir dan aneka boga bahari.",
+    "price_idr": 45000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Indomie Seafood",
+      "price_idr": 45000,
+      "description": "Indomie istimewa bercita rasa rempah pesisir dan aneka boga bahari."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/XxxFrDGD/Indomie-Aceh-Cumi.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Indomie%20Aceh%20Seafood",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/iba-005/",
+    "local_image_path": null
+  },
+  {
+    "id": "IBA-006",
+    "sku": "IBA-006",
+    "title": "Indomie Bumbu Aceh Special",
+    "category": "Indomie Bumbu Aceh",
+    "description": "Puncak kelezatan indomie dengan racikan bumbu Aceh utuh dan isian melimpah.",
+    "price_idr": 48000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Indomie Special",
+      "price_idr": 48000,
+      "description": "Puncak kelezatan indomie dengan racikan bumbu Aceh utuh dan isian melimpah."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/XxxFrDGD/Indomie-Aceh-Cumi.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Indomie%20Aceh%20Special",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/iba-006/",
+    "local_image_path": null
+  },
+  {
+    "id": "IDK-001",
+    "sku": "IDK-001",
+    "title": "Indomie Kampung Telur",
+    "category": "Indomie Kampung",
+    "description": "Olahan indomie simpel namun kaya rasa, seolah menyantap masakan ibu di rumah.",
+    "price_idr": 30000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Indomie Kampung Telur",
+      "price_idr": 30000,
+      "description": "Olahan indomie simpel namun kaya rasa, seolah menyantap masakan ibu di rumah."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/ZpmWTpcH/Indomie-Kampung-Telur.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/idk-001/",
+    "local_image_path": null
+  },
+  {
+    "id": "IDK-002",
+    "sku": "IDK-002",
+    "title": "Indomie Kampung Daging",
+    "category": "Indomie Kampung",
+    "description": "Indomie kuah atau goreng bergaya kampung yang disajikan dengan irisan daging.",
+    "price_idr": 35000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Indomie Kampung Daging",
+      "price_idr": 35000,
+      "description": "Indomie kuah atau goreng bergaya kampung yang disajikan dengan irisan daging."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/ZpmWTpcH/Indomie-Kampung-Telur.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/idk-002/",
+    "local_image_path": null
+  },
+  {
+    "id": "IDK-003",
+    "sku": "IDK-003",
+    "title": "Indomie Kampung Udang",
+    "category": "Indomie Kampung",
+    "description": "Sedapnya indomie racikan rumahan yang makin segar dengan tambahan udang.",
+    "price_idr": 38000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Indomie Kampung Udang",
+      "price_idr": 38000,
+      "description": "Sedapnya indomie racikan rumahan yang makin segar dengan tambahan udang."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/ZpmWTpcH/Indomie-Kampung-Telur.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/idk-003/",
+    "local_image_path": null
+  },
+  {
+    "id": "IDK-004",
+    "sku": "IDK-004",
+    "title": "Indomie Kampung Cumi",
+    "category": "Indomie Kampung",
+    "description": "Nostalgia rasa indomie buatan rumah berpadu potongan cumi yang lezat.",
+    "price_idr": 38000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Indomie Kampung Cumi",
+      "price_idr": 38000,
+      "description": "Nostalgia rasa indomie buatan rumah berpadu potongan cumi yang lezat."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/ZpmWTpcH/Indomie-Kampung-Telur.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/idk-004/",
+    "local_image_path": null
+  },
+  {
+    "id": "IDK-005",
+    "sku": "IDK-005",
+    "title": "Indomie Kampung Seafood",
+    "category": "Indomie Kampung",
+    "description": "Kenikmatan indomie kampung bertabur aneka seafood untuk menceriakan hari.",
+    "price_idr": 40000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Indomie Kampung Seafood",
+      "price_idr": 40000,
+      "description": "Kenikmatan indomie kampung bertabur aneka seafood untuk menceriakan hari."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/ZpmWTpcH/Indomie-Kampung-Telur.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/idk-005/",
+    "local_image_path": null
+  },
+  {
+    "id": "IDK-006",
+    "sku": "IDK-006",
+    "title": "Indomie Kampung Special",
+    "category": "Indomie Kampung",
+    "description": "Sajian indomie klasik rumahan dengan seluruh topping terbaik kami.",
+    "price_idr": 45000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Indomie Kampung Special",
+      "price_idr": 45000,
+      "description": "Sajian indomie klasik rumahan dengan seluruh topping terbaik kami."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/ZpmWTpcH/Indomie-Kampung-Telur.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/idk-006/",
+    "local_image_path": null
+  },
+  {
+    "id": "LSA-001",
+    "sku": "LSA-001",
+    "title": "Lontong Sayur Aceh Biasa",
+    "category": "Lontong Sayur Aceh",
+    "description": "Lontong lembut dalam siraman kuah santan kaya rempah yang menghangatkan suasana.",
+    "price_idr": 26000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Lontong Sayur Biasa",
+      "price_idr": 26000,
+      "description": "Lontong lembut dalam siraman kuah santan kaya rempah yang menghangatkan suasana."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/GQFKFT2z/Lontong-Sayur-Ayam-Kari.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Lontong%20Sayur%20Biasa",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/lsa-001/",
+    "local_image_path": null
+  },
+  {
+    "id": "LSA-002",
+    "sku": "LSA-002",
+    "title": "Lontong Sayur Aceh Telur",
+    "category": "Lontong Sayur Aceh",
+    "description": "Kelembutan lontong sayur santan yang disempurnakan dengan tambahan telur gurih.",
+    "price_idr": 29000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Lontong Sayur Telur",
+      "price_idr": 29000,
+      "description": "Kelembutan lontong sayur santan yang disempurnakan dengan tambahan telur gurih."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/GQFKFT2z/Lontong-Sayur-Ayam-Kari.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Lontong%20Sayur%20Telur",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/lsa-002/",
+    "local_image_path": null
+  },
+  {
+    "id": "LSA-003",
+    "sku": "LSA-003",
+    "title": "Lontong Sayur Aceh Telur Balado",
+    "category": "Lontong Sayur Aceh",
+    "description": "Harmoni lontong berkuah santan manis gurih bersanding pedasnya telur balado.",
+    "price_idr": 32000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Lontong Sayur Telur Balado",
+      "price_idr": 32000,
+      "description": "Harmoni lontong berkuah santan manis gurih bersanding pedasnya telur balado."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/GQFKFT2z/Lontong-Sayur-Ayam-Kari.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Lontong%20Sayur%20Telur%20Balado",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/lsa-003/",
+    "local_image_path": null
+  },
+  {
+    "id": "LSA-004",
+    "sku": "LSA-004",
+    "title": "Lontong Sayur Aceh Ayam Kari",
+    "category": "Lontong Sayur Aceh",
+    "description": "Lontong perayaan bumbu Aceh dengan potongan ayam kari yang meresap bumbunya.",
+    "price_idr": 38000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Lontong Sayur Ayam Kari",
+      "price_idr": 38000,
+      "description": "Lontong perayaan bumbu Aceh dengan potongan ayam kari yang meresap bumbunya."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/GQFKFT2z/Lontong-Sayur-Ayam-Kari.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Lontong%20Sayur%20Ayam%20Kari",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/lsa-004/",
+    "local_image_path": null
+  },
+  {
+    "id": "LSA-005",
+    "sku": "LSA-005",
+    "title": "Lontong Sayur Aceh Bebek Panggang",
+    "category": "Lontong Sayur Aceh",
+    "description": "Sajian istimewa lontong sayur gurih bersanding bebek panggang empuk.",
+    "price_idr": 40000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Lontong Sayur Bebek Panggang",
+      "price_idr": 40000,
+      "description": "Sajian istimewa lontong sayur gurih bersanding bebek panggang empuk."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/GQFKFT2z/Lontong-Sayur-Ayam-Kari.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Lontong%20Sayur%20Bebek",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/lsa-005/",
+    "local_image_path": null
+  },
+  {
+    "id": "LSA-006",
+    "sku": "LSA-006",
+    "title": "Lontong Sayur Aceh Rendang",
+    "category": "Lontong Sayur Aceh",
+    "description": "Paduan kelezatan lontong sayur Aceh dan potongan daging rendang legit.",
+    "price_idr": 38000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Lontong Sayur Rendang",
+      "price_idr": 38000,
+      "description": "Paduan kelezatan lontong sayur Aceh dan potongan daging rendang legit."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/GQFKFT2z/Lontong-Sayur-Ayam-Kari.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Lontong%20Sayur%20Rendang",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/lsa-006/",
+    "local_image_path": null
+  },
+  {
+    "id": "LSA-007",
+    "sku": "LSA-007",
+    "title": "Lontong Sayur Aceh Tongkol Balado",
+    "category": "Lontong Sayur Aceh",
+    "description": "Lontong hangat berpadu ikan tongkol bumbu balado yang membangkitkan energi.",
+    "price_idr": 38000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Lontong Sayur Tongkol Balado",
+      "price_idr": 38000,
+      "description": "Lontong hangat berpadu ikan tongkol bumbu balado yang membangkitkan energi."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/GQFKFT2z/Lontong-Sayur-Ayam-Kari.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Lontong%20Sayur%20Tongkol%20Lado",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/lsa-007/",
+    "local_image_path": null
+  },
+  {
+    "id": "MKA-001",
+    "sku": "MKA-001",
+    "title": "Ayam Tangkap",
+    "category": "Masakan Khas Aceh",
+    "description": "Potongan ayam berempah hangat dengan renyahnya daun teumuru dan sambal ganja.",
+    "price_idr": 55000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Ayam Tangkap",
+      "price_idr": 52000,
+      "description": "Potongan ayam berempah hangat dengan renyahnya daun teumuru dan sambal ganja."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/Kcp7zdB4/Ayam-Tangkap-1.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Ayam%20Tangkap",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/mka-001/",
+    "local_image_path": null
+  },
+  {
+    "id": "MKA-002",
+    "sku": "MKA-002",
+    "title": "Kari Kambing",
+    "category": "Masakan Khas Aceh",
+    "description": "Kari daging kambing kaya rempah khas perayaan yang siap memanjakan lidah Anda.",
+    "price_idr": 60000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Kari Kambing",
+      "price_idr": 57000,
+      "description": "Kari daging kambing kaya rempah khas perayaan yang siap memanjakan lidah Anda."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/VWvwnT8L/Kari-Kambing-3.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Kari%20Kambing",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/mka-002/",
+    "local_image_path": null
+  },
+  {
+    "id": "MKA-003",
+    "sku": "MKA-003",
+    "title": "Rendang Daging (2 potong)",
+    "category": "Masakan Khas Aceh",
+    "description": "Dua potong daging rendang empuk berselimut bumbu pekat yang diolah perlahan.",
+    "price_idr": 40000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Rendang Daging (2 Potong)",
+      "price_idr": 40000,
+      "description": "Dua potong daging rendang empuk berselimut bumbu pekat yang diolah perlahan."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/9m6fBgSz/Rendang-Daging-1.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Rendang%20Daging",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/mka-003/",
+    "local_image_path": null
+  },
+  {
+    "id": "MKA-005",
+    "sku": "MKA-005",
+    "title": "Ikan Keumamah",
+    "category": "Masakan Khas Aceh",
+    "description": "Hidangan ikonik ikan tongkol kering berempah warisan leluhur Aceh yang legendaris.",
+    "price_idr": 37000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Ikan Keumamah (Ikan Kayu)",
+      "price_idr": 37000,
+      "description": "Hidangan ikonik ikan tongkol kering berempah warisan leluhur Aceh yang legendaris."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/b5NH78T8/Ikan-Keumamah-1.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Ikan%20Keumamah",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/mka-005/",
+    "local_image_path": null
+  },
+  {
+    "id": "MKA-009",
+    "sku": "MKA-009",
+    "title": "Kuah Beulangong",
+    "category": "Masakan Khas Aceh",
+    "description": "Kelezatan kari daging otentik khas Aceh berpadu nangka muda penambah selera.",
+    "price_idr": 55000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Kuah Beulangong",
+      "price_idr": 45000,
+      "description": "Kelezatan kari daging otentik khas Aceh berpadu nangka muda penambah selera."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/1GNkZQmf/Kuah-Beulangong-1.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Kuah%20Beulangong",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/mka-009/",
+    "local_image_path": null
+  },
+  {
+    "id": "DKR-11-006",
+    "sku": null,
+    "title": "Ayam Pramugari",
+    "category": "Masakan Khas Aceh",
+    "description": "Ayam Pramugari, menu De Koeta Radja Cinere dalam kategori Masakan Khas Aceh.",
+    "price_idr": 50000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": null,
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/H1zvps0/Ayam-Pramugari-1.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/dkr-11-006/",
+    "local_image_path": null
+  },
+  {
+    "id": "DKR-11-007",
+    "sku": null,
+    "title": "Ayam Kari",
+    "category": "Masakan Khas Aceh",
+    "description": "Ayam Kari, menu De Koeta Radja Cinere dalam kategori Masakan Khas Aceh.",
+    "price_idr": 30000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": null,
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/LDFFnKW7/Aayam-Kari-1.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Ayam%20Kari",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/dkr-11-007/",
+    "local_image_path": null
+  },
+  {
+    "id": "MTB-001",
+    "sku": "MTB-001",
+    "title": "Martabak Telur",
+    "category": "Martabak",
+    "description": "Kocokan telur dan rempah yang digoreng berbalut kulit tipis pembuka obrolan santai.",
+    "price_idr": 27000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Martabak Telur",
+      "price_idr": 27000,
+      "description": "Kocokan telur dan rempah yang digoreng berbalut kulit tipis pembuka obrolan santai."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/WNr8XSR8/Martabak-Daging-Kuah-Kari.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Martabak%20Telur",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/mtb-001/",
+    "local_image_path": null
+  },
+  {
+    "id": "MTB-002",
+    "sku": "MTB-002",
+    "title": "Martabak Daging",
+    "category": "Martabak",
+    "description": "Gurihnya martabak Aceh yang diisi dengan padatnya daging sapi berbumbu lezat.",
+    "price_idr": 45000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Martabak Daging",
+      "price_idr": 45000,
+      "description": "Gurihnya martabak Aceh yang diisi dengan padatnya daging sapi berbumbu lezat."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/WNr8XSR8/Martabak-Daging-Kuah-Kari.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Martabak%20Daging",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/mtb-002/",
+    "local_image_path": null
+  },
+  {
+    "id": "MTB-003",
+    "sku": "MTB-003",
+    "title": "Martabak Telur – Kuah Kari",
+    "category": "Martabak",
+    "description": "Martabak telur hangat bersanding sempurna dengan cocolan kuah kari pekat.",
+    "price_idr": 34000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Martabak Telur - Kuah Kari",
+      "price_idr": 34000,
+      "description": "Martabak telur hangat bersanding sempurna dengan cocolan kuah kari pekat."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/WNr8XSR8/Martabak-Daging-Kuah-Kari.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Martabak%20Telur%20%2D%20Kuah%20Kari",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/mtb-003/",
+    "local_image_path": null
+  },
+  {
+    "id": "MTB-004",
+    "sku": "MTB-004",
+    "title": "Martabak Daging – Kuah Kari",
+    "category": "Martabak",
+    "description": "Kenikmatan paripurna martabak daging yang dicelup hangatnya kuah kari rempah.",
+    "price_idr": 52000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Martabak Daging - Kuah Kari",
+      "price_idr": 52000,
+      "description": "Kenikmatan paripurna martabak daging yang dicelup hangatnya kuah kari rempah."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/WNr8XSR8/Martabak-Daging-Kuah-Kari.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Martabak%20daging%20kuah%20kari",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/mtb-004/",
+    "local_image_path": null
+  },
+  {
+    "id": "KDP-001",
+    "sku": "KDP-001",
+    "title": "Pisang Goreng",
+    "category": "Kudapan",
+    "description": "Balutan tepung renyah memeluk pisang manis yang hangat menemani kopi Anda.",
+    "price_idr": 17000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Pisang Goreng",
+      "price_idr": 17000,
+      "description": "Balutan tepung renyah memeluk pisang manis yang hangat menemani kopi Anda."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/ccWmKT8K/Pisang-Goreng-Polos.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Pisang%20Goreng",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/kdp-001/",
+    "local_image_path": null
+  },
+  {
+    "id": "KDP-002",
+    "sku": "KDP-002",
+    "title": "Risol Sayur / Mayo (isi 3)",
+    "category": "Kudapan",
+    "description": "Tiga buah kulit renyah berisi sayuran atau mayo lembut penunda lapar ringan.",
+    "price_idr": 17000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Risol (isi 3) Sayur/Mayo",
+      "price_idr": 17000,
+      "description": "Tiga buah kulit renyah berisi sayuran atau mayo lembut penunda lapar ringan."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/kdp-002/",
+    "local_image_path": null
+  },
+  {
+    "id": "KDP-003",
+    "sku": "KDP-003",
+    "title": "Kentang Goreng",
+    "category": "Kudapan",
+    "description": "Camilan santai berupa potongan kentang gurih renyah untuk teman bercengkerama.",
+    "price_idr": 25000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Kentang Goreng",
+      "price_idr": 25000,
+      "description": "Camilan santai berupa potongan kentang gurih renyah untuk teman bercengkerama."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Kentang%20Goreng",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/kdp-003/",
+    "local_image_path": null
+  },
+  {
+    "id": "KDP-004",
+    "sku": "KDP-004",
+    "title": "Timphan",
+    "category": "Kudapan",
+    "description": "Kue basah khas Aceh berbalut daun pisang dengan kemanisan legit yang khas.",
+    "price_idr": 5000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Timphan",
+      "price_idr": 5000,
+      "description": "Kue basah khas Aceh berbalut daun pisang dengan kemanisan legit yang khas."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/kdp-004/",
+    "local_image_path": null
+  },
+  {
+    "id": "KDP-005",
+    "sku": "KDP-005",
+    "title": "Pulut",
+    "category": "Kudapan",
+    "description": "Jajanan ketan gurih mungil penyempurna tegukan kopi pekat saring Anda.",
+    "price_idr": 5000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Pulut",
+      "price_idr": 5000,
+      "description": "Jajanan ketan gurih mungil penyempurna tegukan kopi pekat saring Anda."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/kdp-005/",
+    "local_image_path": null
+  },
+  {
+    "id": "KDP-006",
+    "sku": "KDP-006",
+    "title": "Kuah Duren",
+    "category": "Kudapan",
+    "description": "Manis legitnya hidangan beraroma durian pekat yang membelai lembut lidah.",
+    "price_idr": 25000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Kuah Duren",
+      "price_idr": 25000,
+      "description": "Manis legitnya hidangan beraroma durian pekat yang membelai lembut lidah."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/zWhDDpMv/Kuah-Durian.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Kuah%20Duren",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/kdp-006/",
+    "local_image_path": null
+  },
+  {
+    "id": "KDP-007",
+    "sku": "KDP-007",
+    "title": "Nicah (Rujak Aceh)",
+    "category": "Kudapan",
+    "description": "Kesegaran aneka buah berpadu sambal rujak khas Aceh pelepas penat siang hari.",
+    "price_idr": 25000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Nicah (Rujak aceh)",
+      "price_idr": 25000,
+      "description": "Kesegaran aneka buah berpadu sambal rujak khas Aceh pelepas penat siang hari."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/R4SNys7Q/Nicah.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Nicah",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/kdp-007/",
+    "local_image_path": null
+  },
+  {
+    "id": "RTB-001",
+    "sku": "RTB-001",
+    "title": "Roti Bakar Susu",
+    "category": "Roti Bakar",
+    "description": "Sajian roti hangat berlapis rasa susu manis yang melumer di mulut.",
+    "price_idr": 24000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Roti Bakar Susu",
+      "price_idr": 24000,
+      "description": "Sajian roti hangat berlapis rasa susu manis yang melumer di mulut."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/HLGGHswy/Roti-Bakar-Susu.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Roti%20Bakar%20Susu",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/rtb-001/",
+    "local_image_path": null
+  },
+  {
+    "id": "RTB-002",
+    "sku": "RTB-002",
+    "title": "Roti Bakar Coklat",
+    "category": "Roti Bakar",
+    "description": "Teman santai berupa roti panggang beroles cokelat manis peningkat mood.",
+    "price_idr": 27000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Roti Bakar Coklat",
+      "price_idr": 27000,
+      "description": "Teman santai berupa roti panggang beroles cokelat manis peningkat mood."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/238gC6kx/Roti-Bakar-Coklat.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/rtb-002/",
+    "local_image_path": null
+  },
+  {
+    "id": "RTB-003",
+    "sku": "RTB-003",
+    "title": "Roti Bakar Keju",
+    "category": "Roti Bakar",
+    "description": "Roti panggang bertabur parutan keju gurih melimpah yang memanjakan lidah.",
+    "price_idr": 27000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Roti Bakar Keju",
+      "price_idr": 27000,
+      "description": "Roti panggang bertabur parutan keju gurih melimpah yang memanjakan lidah."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/rtb-003/",
+    "local_image_path": null
+  },
+  {
+    "id": "RTB-004",
+    "sku": "RTB-004",
+    "title": "Roti Bakar Coklat Susu",
+    "category": "Roti Bakar",
+    "description": "Perpaduan klasik cokelat dan susu yang meleleh hangat di antara lapisan roti.",
+    "price_idr": 29000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Roti Bakar Coklat Susu",
+      "price_idr": 29000,
+      "description": "Perpaduan klasik cokelat dan susu yang meleleh hangat di antara lapisan roti."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Roti%20Bakar%20Coklat%20Susu",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/rtb-004/",
+    "local_image_path": null
+  },
+  {
+    "id": "RTB-005",
+    "sku": "RTB-005",
+    "title": "Roti Bakar Keju Susu",
+    "category": "Roti Bakar",
+    "description": "Harmoni rasa manis susu dan gurihnya keju dalam setangkup roti bakar.",
+    "price_idr": 29000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Roti Bakar Keju susu",
+      "price_idr": 29000,
+      "description": "Harmoni rasa manis susu dan gurihnya keju dalam setangkup roti bakar."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/TM6g2vFt/Roti-Bakar-Keju-Susu.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Roti%20Bakar%20Keju%20Susu",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/rtb-005/",
+    "local_image_path": null
+  },
+  {
+    "id": "RTB-006",
+    "sku": "RTB-006",
+    "title": "Roti Bakar Coklat Keju",
+    "category": "Roti Bakar",
+    "description": "Cita rasa manis gurih idola banyak orang di atas roti panggangan hangat.",
+    "price_idr": 30000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Roti Bakar Coklat Keju",
+      "price_idr": 30000,
+      "description": "Cita rasa manis gurih idola banyak orang di atas roti panggangan hangat."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/rtb-006/",
+    "local_image_path": null
+  },
+  {
+    "id": "RTB-007",
+    "sku": "RTB-007",
+    "title": "Roti Bakar Coklat Keju Susu",
+    "category": "Roti Bakar",
+    "description": "Kelezatan tanpa kompromi dengan kombinasi tiga rasa favorit keluarga Anda.",
+    "price_idr": 32000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Roti Bakar Coklat Keju Susu",
+      "price_idr": 32000,
+      "description": "Kelezatan tanpa kompromi dengan kombinasi tiga rasa favorit keluarga Anda."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/LzPrGJt9/Roti-Bakar-Coklat-Keju-Susu.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Roti%20Bakar%20Coklat%20Keju%20Susu",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/rtb-007/",
+    "local_image_path": null
+  },
+  {
+    "id": "RTB-008",
+    "sku": "RTB-008",
+    "title": "Roti Bakar Srikaya",
+    "category": "Roti Bakar",
+    "description": "Manisnya selai srikaya legit yang mengolesi lapisan roti beraroma panggang.",
+    "price_idr": 27000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Roti Bakar Srikaya",
+      "price_idr": 27000,
+      "description": "Manisnya selai srikaya legit yang mengolesi lapisan roti beraroma panggang."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/8nzNQzPL/ROTI-BAKAR-SRIKAYA.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/rtb-008/",
+    "local_image_path": null
+  },
+  {
+    "id": "RTB-009",
+    "sku": "RTB-009",
+    "title": "Roti Bakar Srikaya Keju",
+    "category": "Roti Bakar",
+    "description": "Paduan selai srikaya lokal bersanding dengan gurihnya keju yang unik.",
+    "price_idr": 30000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Roti Bakar Srikaya Keju",
+      "price_idr": 30000,
+      "description": "Paduan selai srikaya lokal bersanding dengan gurihnya keju yang unik."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/p8MYgxm/ROTI-BAKAR-SRIKAYA-KEJU.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Roti%20Bakar%20Srikaya%20Keju",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/rtb-009/",
+    "local_image_path": null
+  },
+  {
+    "id": "RTB-010",
+    "sku": "RTB-010",
+    "title": "Roti Bakar Telur",
+    "category": "Roti Bakar",
+    "description": "Roti bakar gurih berpadu sajian telur yang cocok untuk sarapan atau ganjal perut.",
+    "price_idr": 34000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Roti Bakar Telur",
+      "price_idr": 34000,
+      "description": "Roti bakar gurih berpadu sajian telur yang cocok untuk sarapan atau ganjal perut."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/TM2CJ6mz/Roti-Bakar-Telur.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Roti%20Bakar%20Telur",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/rtb-010/",
+    "local_image_path": null
+  },
+  {
+    "id": "RTB-011",
+    "sku": "RTB-011",
+    "title": "Roti Bakar Keumamah Mozzarella",
+    "category": "Roti Bakar",
+    "description": "Kreasi unik bertemunya ikan tradisional Aceh dengan keju mozzarella leleh.",
+    "price_idr": 47000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Roti Bakar Keumamah Mozzarella",
+      "price_idr": 47000,
+      "description": "Kreasi unik bertemunya ikan tradisional Aceh dengan keju mozzarella leleh."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/hRQmHtGn/Roti-Bakar-Keumamah-Mozarella.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Roti%20Bakar%20Keumamah%20Mozarella",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/rtb-011/",
+    "local_image_path": null
+  },
+  {
+    "id": "RTB-012",
+    "sku": "RTB-012",
+    "title": "Roti Bakar Koeta Radja",
+    "category": "Roti Bakar",
+    "description": "Sajian signature roti bakar berlapis daging, telur, dan selada istimewa.",
+    "price_idr": 50000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Roti Bakar Koeta Radja",
+      "price_idr": 50000,
+      "description": "Sajian signature roti bakar berlapis daging, telur, dan selada istimewa."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/TMNnwSKc/Roti-Bakar-Koeta-Radja.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Roti%20Bakar%20Koeta%20Radja",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/rtb-012/",
+    "local_image_path": null
+  },
+  {
+    "id": "RTC-001",
+    "sku": "RTC-001",
+    "title": "Roti Canai Polos",
+    "category": "Roti Canai",
+    "description": "Roti tipis berlapis nan gurih renyah, nikmat disobek selagi mengepul hangat.",
+    "price_idr": 17000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Roti Canai Polos",
+      "price_idr": 17000,
+      "description": "Roti tipis berlapis nan gurih renyah, nikmat disobek selagi mengepul hangat."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/PJcWyRB/Canai-Polos.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Roti%20Canai%20Polos",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/rtc-001/",
+    "local_image_path": null
+  },
+  {
+    "id": "RTC-002",
+    "sku": "RTC-002",
+    "title": "Roti Canai Gula",
+    "category": "Roti Canai",
+    "description": "Taburan gula pasir di atas roti canai hangat yang memberi sensasi manis renyah.",
+    "price_idr": 20000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Roti Canai Gula",
+      "price_idr": 20000,
+      "description": "Taburan gula pasir di atas roti canai hangat yang memberi sensasi manis renyah."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/kVK1TTpW/Canai-Gula.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/rtc-002/",
+    "local_image_path": null
+  },
+  {
+    "id": "RTC-003",
+    "sku": "RTC-003",
+    "title": "Roti Canai Susu",
+    "category": "Roti Canai",
+    "description": "Guyuran susu kental manis menyempurnakan gurihnya lapisan canai.",
+    "price_idr": 22000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Roti Canai Susu",
+      "price_idr": 22000,
+      "description": "Guyuran susu kental manis menyempurnakan gurihnya lapisan canai."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/d4GwJPsP/Canai-Susu.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Roti%20Canai%20Susu",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/rtc-003/",
+    "local_image_path": null
+  },
+  {
+    "id": "RTC-004",
+    "sku": "RTC-004",
+    "title": "Roti Canai Coklat",
+    "category": "Roti Canai",
+    "description": "Balutan cokelat manis pada roti canai berlapis yang menghangatkan suasana.",
+    "price_idr": 24000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Roti Canai Coklat",
+      "price_idr": 24000,
+      "description": "Balutan cokelat manis pada roti canai berlapis yang menghangatkan suasana."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/5X5kMCLP/Canai-Coklat.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/rtc-004/",
+    "local_image_path": null
+  },
+  {
+    "id": "RTC-005",
+    "sku": "RTC-005",
+    "title": "Roti Canai Keju",
+    "category": "Roti Canai",
+    "description": "Gurih bertemu gurih; perpaduan roti canai renyah dan parutan keju tebal.",
+    "price_idr": 24000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Roti Canai Keju",
+      "price_idr": 24000,
+      "description": "Gurih bertemu gurih; perpaduan roti canai renyah dan parutan keju tebal."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/bggf4kLL/Canai-Keju.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/rtc-005/",
+    "local_image_path": null
+  },
+  {
+    "id": "RTC-006",
+    "sku": "RTC-006",
+    "title": "Roti Canai Coklat Susu",
+    "category": "Roti Canai",
+    "description": "Kenikmatan ganda cokelat dan susu di setiap sobekan roti canai Anda.",
+    "price_idr": 27000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Roti Canai Coklat Susu",
+      "price_idr": 27000,
+      "description": "Kenikmatan ganda cokelat dan susu di setiap sobekan roti canai Anda."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Roti%20Canai%20Coklat%20Susu",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/rtc-006/",
+    "local_image_path": null
+  },
+  {
+    "id": "RTC-007",
+    "sku": "RTC-007",
+    "title": "Roti Canai Keju Susu",
+    "category": "Roti Canai",
+    "description": "Roti canai berpadu rasa keju dan manisnya susu yang selalu jadi andalan.",
+    "price_idr": 27000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Roti Canai Keju Susu",
+      "price_idr": 27000,
+      "description": "Roti canai berpadu rasa keju dan manisnya susu yang selalu jadi andalan."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Roti%20Canai%20Keju%20Susu",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/rtc-007/",
+    "local_image_path": null
+  },
+  {
+    "id": "RTC-008",
+    "sku": "RTC-008",
+    "title": "Roti Canai Coklat Keju",
+    "category": "Roti Canai",
+    "description": "Cita rasa manis asin cokelat keju menyatu di atas renyahnya canai.",
+    "price_idr": 30000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Roti Canai Coklat Keju",
+      "price_idr": 30000,
+      "description": "Cita rasa manis asin cokelat keju menyatu di atas renyahnya canai."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/rKDpHh3G/Canai-Coklat-Keju.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/rtc-008/",
+    "local_image_path": null
+  },
+  {
+    "id": "RTC-009",
+    "sku": "RTC-009",
+    "title": "Roti Canai Kuah Susu",
+    "category": "Roti Canai",
+    "description": "Roti canai garing yang disajikan bersama kuah susu legit pemanja hati.",
+    "price_idr": 24000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Roti Canai Kuah Susu",
+      "price_idr": 24000,
+      "description": "Roti canai garing yang disajikan bersama kuah susu legit pemanja hati."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/6Gj1TKS/Canai-Kuah-Susu.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/rtc-009/",
+    "local_image_path": null
+  },
+  {
+    "id": "RTC-010",
+    "sku": "RTC-010",
+    "title": "Roti Canai Coklat Keju Susu",
+    "category": "Roti Canai",
+    "description": "Kemanisan paling lengkap untuk Anda pecinta rasa melimpah pada roti canai.",
+    "price_idr": 32000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Roti Canai Coklat Keju Susu",
+      "price_idr": 32000,
+      "description": "Kemanisan paling lengkap untuk Anda pecinta rasa melimpah pada roti canai."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Roti%20Canai%20Keju%20Coklat%20Susu",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/rtc-010/",
+    "local_image_path": null
+  },
+  {
+    "id": "RTC-011",
+    "sku": "RTC-011",
+    "title": "Roti Canai Durian",
+    "category": "Roti Canai",
+    "description": "Aroma khas dan manisnya selai durian tebal di atas roti canai berlipat.",
+    "price_idr": 42000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Roti Canai Durian",
+      "price_idr": 42000,
+      "description": "Aroma khas dan manisnya selai durian tebal di atas roti canai berlipat."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/QvdSZgp1/Canai-Kuah-Durian.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Canai%20Duren",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/rtc-011/",
+    "local_image_path": null
+  },
+  {
+    "id": "RTC-012",
+    "sku": "RTC-012",
+    "title": "Roti Canai Kuah Kari",
+    "category": "Roti Canai",
+    "description": "Tradisi menyobek canai hangat dan mencelupkannya dalam kuah kari kaya rempah.",
+    "price_idr": 27000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Roti Canai Kuah Kari",
+      "price_idr": 27000,
+      "description": "Tradisi menyobek canai hangat dan mencelupkannya dalam kuah kari kaya rempah."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/0yRkMPXn/Canai-Kuah-Kari.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Roti%20Canai%20Kuah%20Kari",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/rtc-012/",
+    "local_image_path": null
+  },
+  {
+    "id": "RTC-013",
+    "sku": "RTC-013",
+    "title": "Roti Canai Telur",
+    "category": "Roti Canai",
+    "description": "Roti canai yang dipanggang menyatu bersama telur, padat dan mengenyangkan.",
+    "price_idr": 27000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Roti Canai Telur",
+      "price_idr": 27000,
+      "description": "Roti canai yang dipanggang menyatu bersama telur, padat dan mengenyangkan."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/nsGNJYRH/Canai-Telur.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Roti%20Canai%20Telur",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/rtc-013/",
+    "local_image_path": null
+  },
+  {
+    "id": "RTC-014",
+    "sku": "RTC-014",
+    "title": "Roti Canai Tisu",
+    "category": "Roti Canai",
+    "description": "Roti canai tipis menjulang tinggi yang garing, manis, dan seru dinikmati bersama.",
+    "price_idr": 37000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Roti Canai Tisu",
+      "price_idr": 37000,
+      "description": "Roti canai tipis menjulang tinggi yang garing, manis, dan seru dinikmati bersama."
+    },
+    "price_conflict": false,
+    "image_url": "https://i.ibb.co.com/20FgMmkC/Canai-Tisu.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/rtc-014/",
+    "local_image_path": null
+  },
+  {
+    "id": "GLG-001",
+    "sku": "GLG-001",
+    "title": "Gulgul",
+    "category": "Gulgul",
+    "description": "Roti gulung manis lembut yang hangat menyapa indera pencecap Anda hari ini.",
+    "price_idr": 27000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Gulgul",
+      "price_idr": 27000,
+      "description": "Roti gulung manis lembut yang hangat menyapa indera pencecap Anda hari ini."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Roti%20Canai%20Gulgul",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/glg-001/",
+    "local_image_path": null
+  },
+  {
+    "id": "GLG-002",
+    "sku": "GLG-002",
+    "title": "Gulgul Coklat",
+    "category": "Gulgul",
+    "description": "Roti lembut berbalut cokelat manis penyempurna cerita sore bersama kawan.",
+    "price_idr": 27000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Gulgul Coklat",
+      "price_idr": 27000,
+      "description": "Roti lembut berbalut cokelat manis penyempurna cerita sore bersama kawan."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/glg-002/",
+    "local_image_path": null
+  },
+  {
+    "id": "GLG-003",
+    "sku": "GLG-003",
+    "title": "Gulgul Coklat Keju",
+    "category": "Gulgul",
+    "description": "Roti gulung berisikan harmoni klasik cokelat dan parutan keju yang gurih.",
+    "price_idr": 30000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Gulgul Coklat Keju",
+      "price_idr": 30000,
+      "description": "Roti gulung berisikan harmoni klasik cokelat dan parutan keju yang gurih."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Roti%20Canai%20Gulgul%20Coklat%20Keju",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/glg-003/",
+    "local_image_path": null
+  },
+  {
+    "id": "GLG-004",
+    "sku": "GLG-004",
+    "title": "Gulgul Srikaya",
+    "category": "Gulgul",
+    "description": "Gulungan roti hangat dengan isian selai srikaya legit khas tempo dulu.",
+    "price_idr": 27000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Gulgul Srikaya",
+      "price_idr": 27000,
+      "description": "Gulungan roti hangat dengan isian selai srikaya legit khas tempo dulu."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/glg-004/",
+    "local_image_path": null
+  },
+  {
+    "id": "GLG-005",
+    "sku": "GLG-005",
+    "title": "Gulgul Srikaya Keju",
+    "category": "Gulgul",
+    "description": "Manis srikaya disandingkan keju dalam balutan roti lembut yang menenangkan.",
+    "price_idr": 30000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Gulgul Srikaya Keju",
+      "price_idr": 30000,
+      "description": "Manis srikaya disandingkan keju dalam balutan roti lembut yang menenangkan."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Roti%20Canai%20Gulgul%20Srikaya%20Keju",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/glg-005/",
+    "local_image_path": null
+  },
+  {
+    "id": "GLG-006",
+    "sku": "GLG-006",
+    "title": "Gulgul Pisang",
+    "category": "Gulgul",
+    "description": "Manisnya buah pisang hangat berpadu serasi di dalam balutan adonan gulgul.",
+    "price_idr": 27000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Gulgul Pisang",
+      "price_idr": 27000,
+      "description": "Manisnya buah pisang hangat berpadu serasi di dalam balutan adonan gulgul."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/glg-006/",
+    "local_image_path": null
+  },
+  {
+    "id": "GLG-007",
+    "sku": "GLG-007",
+    "title": "Gulgul Pisang Keju",
+    "category": "Gulgul",
+    "description": "Kesempurnaan pisang dan keju berbaur di dalam roti gulung spesial kami.",
+    "price_idr": 30000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Gulgul Pisang Keju",
+      "price_idr": 30000,
+      "description": "Kesempurnaan pisang dan keju berbaur di dalam roti gulung spesial kami."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/glg-007/",
+    "local_image_path": null
+  },
+  {
+    "id": "GLG-008",
+    "sku": "GLG-008",
+    "title": "Gulgul Pisang Coklat",
+    "category": "Gulgul",
+    "description": "Paduan klasik rasa pisang dan lelehan cokelat pemanis setiap teguk kopi Anda.",
+    "price_idr": 30000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Gulgul Pisang Coklat",
+      "price_idr": 30000,
+      "description": "Paduan klasik rasa pisang dan lelehan cokelat pemanis setiap teguk kopi Anda."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/glg-008/",
+    "local_image_path": null
+  },
+  {
+    "id": "GLG-009",
+    "sku": "GLG-009",
+    "title": "Gulgul Pisang Coklat Keju",
+    "category": "Gulgul",
+    "description": "Porsi terlengkap roti gulung dengan rasa maksimal memanjakan lidah.",
+    "price_idr": 32000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Gulgul Pisang Coklat Keju",
+      "price_idr": 32000,
+      "description": "Porsi terlengkap roti gulung dengan rasa maksimal memanjakan lidah."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/glg-009/",
+    "local_image_path": null
+  },
+  {
+    "id": "TEH-001",
+    "sku": "TEH-001",
+    "title": "Teh Tarik Panas",
+    "category": "Aneka Teh",
+    "description": "Tarikan legit teh dan susu menyajikan buih pelukan hangat di tenggorokan.",
+    "price_idr": 25000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Teh Tarik Panas",
+      "price_idr": 24000,
+      "description": "Tarikan legit teh dan susu menyajikan buih pelukan hangat di tenggorokan."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/NdKqb7SN/Teh-Tarik-Panas.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Teh%20Tarik",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/teh-001/",
+    "local_image_path": null
+  },
+  {
+    "id": "TEH-002",
+    "sku": "TEH-002",
+    "title": "Teh Tarik Green Tea Panas",
+    "category": "Aneka Teh",
+    "description": "Teh hijau tarik berasap dengan buih creamy yang menenangkan jiwa.",
+    "price_idr": 25000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Teh Tarik Green Tea Panas",
+      "price_idr": 24000,
+      "description": "Teh hijau tarik berasap dengan buih creamy yang menenangkan jiwa."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/RpyKKQnn/Teh-Tarik-Green-Tea-Panas-1.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Teh%20Tarik%20Green%20Tea",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/teh-002/",
+    "local_image_path": null
+  },
+  {
+    "id": "TEH-003",
+    "sku": "TEH-003",
+    "title": "Es Teh Tarik",
+    "category": "Aneka Teh",
+    "description": "Dinginnya es teh tarik dengan legitnya susu yang melegakan dahaga Anda.",
+    "price_idr": 28000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Es Teh Tarik",
+      "price_idr": 27000,
+      "description": "Dinginnya es teh tarik dengan legitnya susu yang melegakan dahaga Anda."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/Hf028f6b/Es-Teh-Tarik.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Es%20Teh%20Tarik",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/teh-003/",
+    "local_image_path": null
+  },
+  {
+    "id": "TEH-004",
+    "sku": "TEH-004",
+    "title": "Es Teh Tarik Green Tea",
+    "category": "Aneka Teh",
+    "description": "Kesegaran racikan teh hijau tarik dingin untuk mencairkan suasana siang terik.",
+    "price_idr": 28000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Es Teh Tarik Green Tea",
+      "price_idr": 27000,
+      "description": "Kesegaran racikan teh hijau tarik dingin untuk mencairkan suasana siang terik."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/KjqTVdGP/Es-Teh-Tarik-Greentea.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Es%20Teh%20Tarik%20Greentea",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/teh-004/",
+    "local_image_path": null
+  },
+  {
+    "id": "TEH-005",
+    "sku": "TEH-005",
+    "title": "Es Teh Tarik Cincau",
+    "category": "Aneka Teh",
+    "description": "Serutan cincau kenyal dalam balutan es teh tarik manis penyegar raga.",
+    "price_idr": 31000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Es Teh Tarik Cincau",
+      "price_idr": 30000,
+      "description": "Serutan cincau kenyal dalam balutan es teh tarik manis penyegar raga."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/zWHPcjTx/Es-Teh-Tarik-Cincau.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/teh-005/",
+    "local_image_path": null
+  },
+  {
+    "id": "TEH-006",
+    "sku": "TEH-006",
+    "title": "Es Teh Tarik Green Tea Cincau",
+    "category": "Aneka Teh",
+    "description": "Perpaduan es green tea tarik dengan cincau hitam untuk sensasi asik di mulut.",
+    "price_idr": 31000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Es Teh Tarik Green Tea Cincau",
+      "price_idr": 30000,
+      "description": "Perpaduan es green tea tarik dengan cincau hitam untuk sensasi asik di mulut."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/7NdbDwRG/Es-Teh-Tarik-Greentea-Cincau-1.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/teh-006/",
+    "local_image_path": null
+  },
+  {
+    "id": "TEH-007",
+    "sku": "TEH-007",
+    "title": "Teh Tawar Panas",
+    "category": "Aneka Teh",
+    "description": "Teh seduh harum tanpa gula yang sederhana namun memberi damai.",
+    "price_idr": 7000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Teh Tawar Panas",
+      "price_idr": 6000,
+      "description": "Teh seduh harum tanpa gula yang sederhana namun memberi damai."
+    },
+    "price_conflict": true,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Teh%20Tawar",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/teh-007/",
+    "local_image_path": null
+  },
+  {
+    "id": "TEH-008",
+    "sku": "TEH-008",
+    "title": "Teh Manis Panas",
+    "category": "Aneka Teh",
+    "description": "Seduhan teh klasik dengan kehangatan manis yang menemani sajian rempah Anda.",
+    "price_idr": 13000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Teh Manis Panas",
+      "price_idr": 12000,
+      "description": "Seduhan teh klasik dengan kehangatan manis yang menemani sajian rempah Anda."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/ZRXtRSPY/Teh-Manis-Panas.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Teh%20Manis",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/teh-008/",
+    "local_image_path": null
+  },
+  {
+    "id": "TEH-009",
+    "sku": "TEH-009",
+    "title": "Es Teh Tawar",
+    "category": "Aneka Teh",
+    "description": "Es teh segar pelepas haus tanpa tambahan gula, menyeimbangkan lidah.",
+    "price_idr": 13000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Es Teh Tawar",
+      "price_idr": 12000,
+      "description": "Es teh segar pelepas haus tanpa tambahan gula, menyeimbangkan lidah."
+    },
+    "price_conflict": true,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Es%20Teh%20Tawar",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/teh-009/",
+    "local_image_path": null
+  },
+  {
+    "id": "TEH-010",
+    "sku": "TEH-010",
+    "title": "Es Teh Manis",
+    "category": "Aneka Teh",
+    "description": "Kesegaran abadi es teh manis dingin penawar dahaga usai menyantap pedas.",
+    "price_idr": 16000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Es Teh Manis",
+      "price_idr": 18000,
+      "description": "Kesegaran abadi es teh manis dingin penawar dahaga usai menyantap pedas."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/fGNmPY1P/Es-Teh-Manis.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Es%20Teh%20Manis",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/teh-010/",
+    "local_image_path": null
+  },
+  {
+    "id": "TEH-011",
+    "sku": "TEH-011",
+    "title": "Es Lemon Tea",
+    "category": "Aneka Teh",
+    "description": "Perasan lemon segar dalam seduhan teh dingin yang memberi energi baru.",
+    "price_idr": 25000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Es Lemon Tea",
+      "price_idr": 24000,
+      "description": "Perasan lemon segar dalam seduhan teh dingin yang memberi energi baru."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/hxHQ5hqx/Es-Lemontea.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Es%20Lemon%20Tea",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/teh-011/",
+    "local_image_path": null
+  },
+  {
+    "id": "TEH-012",
+    "sku": "TEH-012",
+    "title": "Es Teh Hijau Tawar",
+    "category": "Aneka Teh",
+    "description": "Teh hijau dingin alami nan menenangkan tanpa rasa manis buatan.",
+    "price_idr": 13000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Es Teh Hijau Tawar",
+      "price_idr": 12000,
+      "description": "Teh hijau dingin alami nan menenangkan tanpa rasa manis buatan."
+    },
+    "price_conflict": true,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Es%20Teh%20Hijau%20Tawar",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/teh-012/",
+    "local_image_path": null
+  },
+  {
+    "id": "TEH-013",
+    "sku": "TEH-013",
+    "title": "Es Teh Hijau Manis",
+    "category": "Aneka Teh",
+    "description": "Kesegaran teh hijau berpadu rasa manis dingin pengembali kebugaran.",
+    "price_idr": 16000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Es Teh Hijau Manis",
+      "price_idr": 18000,
+      "description": "Kesegaran teh hijau berpadu rasa manis dingin pengembali kebugaran."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/nqQZqZ6Z/ES-TEH-HIJAU-MANIS.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Es%20Teh%20Hijau%20Manis",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/teh-013/",
+    "local_image_path": null
+  },
+  {
+    "id": "TEH-014",
+    "sku": "TEH-014",
+    "title": "Teh Hijau Manis Panas",
+    "category": "Aneka Teh",
+    "description": "Kehangatan teh hijau yang diseduh manis untuk merilekskan tubuh.",
+    "price_idr": 13000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Teh Hijau Manis Panas",
+      "price_idr": 12000,
+      "description": "Kehangatan teh hijau yang diseduh manis untuk merilekskan tubuh."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/Zqy5xVK/Teh-Hijau-Manis-Panas.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Teh%20Hijau%20Manis",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/teh-014/",
+    "local_image_path": null
+  },
+  {
+    "id": "TEH-015",
+    "sku": "TEH-015",
+    "title": "Teh Hijau Tawar Panas",
+    "category": "Aneka Teh",
+    "description": "Seduhan teh hijau otentik bersuhu hangat peluntur sisa lemak bumbu.",
+    "price_idr": 7000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Teh Hijau Tawar Panas",
+      "price_idr": 6000,
+      "description": "Seduhan teh hijau otentik bersuhu hangat peluntur sisa lemak bumbu."
+    },
+    "price_conflict": true,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Teh%20Hijau%20Tawar",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/teh-015/",
+    "local_image_path": null
+  },
+  {
+    "id": "TEH-016",
+    "sku": "TEH-016",
+    "title": "Teh Telur Kocok",
+    "category": "Aneka Teh",
+    "description": "Minuman tradisi perpaduan teh hangat dan buih telur pengembali stamina.",
+    "price_idr": 23000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Teh Telur Kocok",
+      "price_idr": 22000,
+      "description": "Minuman tradisi perpaduan teh hangat dan buih telur pengembali stamina."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/9Hnnn6z1/TEH-KOCOK-TELUR.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Teh%20Telur%20Kocok",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/teh-016/",
+    "local_image_path": null
+  },
+  {
+    "id": "TEH-017",
+    "sku": "TEH-017",
+    "title": "Lemon Tea Panas",
+    "category": "Aneka Teh",
+    "description": "Kehangatan teh berpadu asam segar lemon yang begitu melegakan tenggorokan.",
+    "price_idr": 23000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Lemon Tea Panas",
+      "price_idr": 22000,
+      "description": "Kehangatan teh berpadu asam segar lemon yang begitu melegakan tenggorokan."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/WNj0W9Rx/Lemontea-Panas.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Lemon%20Tea",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/teh-017/",
+    "local_image_path": null
+  },
+  {
+    "id": "KOP-001",
+    "sku": "KOP-001",
+    "title": "Kopi Khop",
+    "category": "Aneka Kopi",
+    "description": "Sensasi ngopi unik dengan gelas terbalik khas pesisir barat Aceh.",
+    "price_idr": 30000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Kopi Khop",
+      "price_idr": 29000,
+      "description": "Sensasi ngopi unik dengan gelas terbalik khas pesisir barat Aceh."
+    },
+    "price_conflict": true,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/kop-001/",
+    "local_image_path": null
+  },
+  {
+    "id": "KOP-002",
+    "sku": "KOP-002",
+    "title": "Kopi Itam",
+    "category": "Aneka Kopi",
+    "description": "Kopi saring pekat hitam khas Tanah Rencong dengan aroma semerbak.",
+    "price_idr": 21000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Kopi Itam",
+      "price_idr": 20000,
+      "description": "Kopi saring pekat hitam khas Tanah Rencong dengan aroma semerbak."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/GQSn9VHr/Kopi-Itam.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Kopi%20Hitam",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/kop-002/",
+    "local_image_path": null
+  },
+  {
+    "id": "KOP-003",
+    "sku": "KOP-003",
+    "title": "Kopi Pancung",
+    "category": "Aneka Kopi",
+    "description": "Setengah porsi kopi saring hitam legam, pas untuk waktu singkat Anda.",
+    "price_idr": 15000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Kopi Pancung",
+      "price_idr": 14000,
+      "description": "Setengah porsi kopi saring hitam legam, pas untuk waktu singkat Anda."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/F4Zpd4LD/Kopi-Pancung.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/kop-003/",
+    "local_image_path": null
+  },
+  {
+    "id": "KOP-004",
+    "sku": "KOP-004",
+    "title": "Kopi Sanger",
+    "category": "Aneka Kopi",
+    "description": "Harmoni pas antara kopi saring pekat dengan sedikit tarikan susu kental manis.",
+    "price_idr": 24000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Kopi Sanger",
+      "price_idr": 23000,
+      "description": "Harmoni pas antara kopi saring pekat dengan sedikit tarikan susu kental manis."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/fd5ZYcth/Kopi-Sanger.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Kopi%20Sanger",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/kop-004/",
+    "local_image_path": null
+  },
+  {
+    "id": "KOP-005",
+    "sku": "KOP-005",
+    "title": "Kopi Susu",
+    "category": "Aneka Kopi",
+    "description": "Kopi racikan tradisional berpadu susu kental yang manis menghangatkan.",
+    "price_idr": 24000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Kopi Susu",
+      "price_idr": 23000,
+      "description": "Kopi racikan tradisional berpadu susu kental yang manis menghangatkan."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/NdgknLRH/Kopi-Susu.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Kopi%20Susu",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/kop-005/",
+    "local_image_path": null
+  },
+  {
+    "id": "KOP-006",
+    "sku": "KOP-006",
+    "title": "Es Kopi Sanger",
+    "category": "Aneka Kopi",
+    "description": "Kesegaran kopi sanger dingin yang mencerahkan kembali pikiran siang hari Anda.",
+    "price_idr": 27000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Es Kopi Sanger",
+      "price_idr": 26000,
+      "description": "Kesegaran kopi sanger dingin yang mencerahkan kembali pikiran siang hari Anda."
+    },
+    "price_conflict": true,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Es%20Kopi%20Sanger",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/kop-006/",
+    "local_image_path": null
+  },
+  {
+    "id": "KOP-007",
+    "sku": "KOP-007",
+    "title": "Es Kopi Susu",
+    "category": "Aneka Kopi",
+    "description": "Kopi pekat bersusu yang disajikan dingin pelepas gerah dan pengusir kantuk.",
+    "price_idr": 27000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Es Kopi Susu",
+      "price_idr": 26000,
+      "description": "Kopi pekat bersusu yang disajikan dingin pelepas gerah dan pengusir kantuk."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/TDnNLrHH/ES-KOPI-SUSU.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Es%20Kopi%20Susu",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/kop-007/",
+    "local_image_path": null
+  },
+  {
+    "id": "KOP-008",
+    "sku": "KOP-008",
+    "title": "Es Kopi Susu Gula Aren",
+    "category": "Aneka Kopi",
+    "description": "Tren manisnya gula aren alami bersatu padu dengan kopi susu dingin Aceh.",
+    "price_idr": 27000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Es Kopi Susu Gula Aren",
+      "price_idr": 26000,
+      "description": "Tren manisnya gula aren alami bersatu padu dengan kopi susu dingin Aceh."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/YFMC0mYk/ES-KOPI-SUSU-GULA-AREN.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Es%20Kopi%20Susu%20Gula%20Aren",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/kop-008/",
+    "local_image_path": null
+  },
+  {
+    "id": "KOP-009",
+    "sku": "KOP-009",
+    "title": "Es Kopi Lemon Soda",
+    "category": "Aneka Kopi",
+    "description": "Sensasi sparkling dan asam segar yang mendobrak racikan kopi dingin.",
+    "price_idr": 30000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Es Kopi Lemon Soda",
+      "price_idr": 29000,
+      "description": "Sensasi sparkling dan asam segar yang mendobrak racikan kopi dingin."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/LzwLF4Sh/Es-Kopi-Lemon-Soda-1.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Es%20Kopi%20Soda%20Lemon",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/kop-009/",
+    "local_image_path": null
+  },
+  {
+    "id": "KOP-010",
+    "sku": "KOP-010",
+    "title": "Kopi Susu Gula Aren",
+    "category": "Aneka Kopi",
+    "description": "Kehangatan kopi susu klasik bermaniskan gula aren yang legit di lidah.",
+    "price_idr": 24000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Kopi Susu Gula Aren",
+      "price_idr": 23000,
+      "description": "Kehangatan kopi susu klasik bermaniskan gula aren yang legit di lidah."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/jkQwh3dQ/Kopi-Susu-Gula-Aren.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Kopi%20Susu%20Gula%20Aren",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/kop-010/",
+    "local_image_path": null
+  },
+  {
+    "id": "KOP-011",
+    "sku": "KOP-011",
+    "title": "Kopi Telur Kocok",
+    "category": "Aneka Kopi",
+    "description": "Racikan pekat kopi dan telur kocok bertenaga untuk menyalakan semangat pagi.",
+    "price_idr": 27000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Kopi Telur Kocok",
+      "price_idr": 26000,
+      "description": "Racikan pekat kopi dan telur kocok bertenaga untuk menyalakan semangat pagi."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/DfYd3qDn/kopi-KOCOK-TELUR.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Kopi%20Telur%20Kocok",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/kop-011/",
+    "local_image_path": null
+  },
+  {
+    "id": "KOP-012",
+    "sku": "KOP-012",
+    "title": "Telur 1/2 Matang",
+    "category": "Aneka Kopi",
+    "description": "Asupan protein dari telur setengah matang hangat pendamping ngopi Anda.",
+    "price_idr": 23000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Telur 1/2 Matang",
+      "price_idr": 22000,
+      "description": "Asupan protein dari telur setengah matang hangat pendamping ngopi Anda."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/twvvN7xf/Telur-Setengah-Matang.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Telur%20Setengah%20Matang",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/kop-012/",
+    "local_image_path": null
+  },
+  {
+    "id": "MNR-001",
+    "sku": "MNR-001",
+    "title": "Air Mineral",
+    "category": "Minuman Ringan",
+    "description": "Air putih mineral kemasan penawar haus yang paling murni dan sehat.",
+    "price_idr": 6000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Air Mineral",
+      "price_idr": 6000,
+      "description": "Air putih mineral kemasan penawar haus yang paling murni dan sehat."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Air%20Mineral%20330ml",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/mnr-001/",
+    "local_image_path": null
+  },
+  {
+    "id": "MNR-002",
+    "sku": "MNR-002",
+    "title": "Air Putih Gelas",
+    "category": "Minuman Ringan",
+    "description": "Segelas air putih netral pelega tenggorokan di sela santap makan Anda.",
+    "price_idr": 3000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Air Putih Gelas",
+      "price_idr": 3000,
+      "description": "Segelas air putih netral pelega tenggorokan di sela santap makan Anda."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/mnr-002/",
+    "local_image_path": null
+  },
+  {
+    "id": "MNR-003",
+    "sku": "MNR-003",
+    "title": "Coklat Susu Panas",
+    "category": "Minuman Ringan",
+    "description": "Kemanisan pekat minuman cokelat bersusu peleleh kepenatan malam.",
+    "price_idr": 24000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Coklat Susu Panas",
+      "price_idr": 23000,
+      "description": "Kemanisan pekat minuman cokelat bersusu peleleh kepenatan malam."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/VpPmXNL2/COKLAT-SUSU-PANAS-1.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Coklat%20Susu%20Panas",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/mnr-003/",
+    "local_image_path": null
+  },
+  {
+    "id": "MNR-004",
+    "sku": "MNR-004",
+    "title": "Es Coklat Susu",
+    "category": "Minuman Ringan",
+    "description": "Minuman es cokelat susu penyegar mood di tengah kesibukan yang padat.",
+    "price_idr": 27000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Es Coklat Susu",
+      "price_idr": 26000,
+      "description": "Minuman es cokelat susu penyegar mood di tengah kesibukan yang padat."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/qF4r0H9Y/Es-Coklat-Susu.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Es%20Coklat%20Susu",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/mnr-004/",
+    "local_image_path": null
+  },
+  {
+    "id": "MNR-005",
+    "sku": "MNR-005",
+    "title": "Es Susu Soda",
+    "category": "Minuman Ringan",
+    "description": "Paduan dingin susu manis dan rintik soda yang menggelitik tenggorokan.",
+    "price_idr": 27000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Es Susu Soda",
+      "price_idr": 26000,
+      "description": "Paduan dingin susu manis dan rintik soda yang menggelitik tenggorokan."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/vxJ8bfRH/Es-Susu-Soda.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Es%20Susu%20Soda",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/mnr-005/",
+    "local_image_path": null
+  },
+  {
+    "id": "MNR-006",
+    "sku": "MNR-006",
+    "title": "Es Soda Gembira",
+    "category": "Minuman Ringan",
+    "description": "Sirup, susu, dan soda yang menghadirkan gelembung kebahagiaan di setiap teguknya.",
+    "price_idr": 30000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Es Soda Gembira",
+      "price_idr": 29000,
+      "description": "Sirup, susu, dan soda yang menghadirkan gelembung kebahagiaan di setiap teguknya."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/mFrpkv7r/Es-Soda-Gembira.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Es%20Soda%20Gembira",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/mnr-006/",
+    "local_image_path": null
+  },
+  {
+    "id": "MNR-007",
+    "sku": "MNR-007",
+    "title": "Es Sirup Kurnia",
+    "category": "Minuman Ringan",
+    "description": "Minuman sirup raspberry legendaris Aceh (Sirup Kurnia) segar idola keluarga.",
+    "price_idr": 19000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Es Sirup Kurnia",
+      "price_idr": 18000,
+      "description": "Minuman sirup raspberry legendaris Aceh (Sirup Kurnia) segar idola keluarga."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/ZzZmsswy/Es-Sirup-Kurnia.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Es%20Sirup%20Kurnia",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/mnr-007/",
+    "local_image_path": null
+  },
+  {
+    "id": "MNR-008",
+    "sku": "MNR-008",
+    "title": "Es Sirup Susu Kurnia",
+    "category": "Minuman Ringan",
+    "description": "Gurih manisnya susu berpadu wanginya es Sirup Kurnia penghilang dahaga.",
+    "price_idr": 24000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Es Sirup Susu Kurnia",
+      "price_idr": 23000,
+      "description": "Gurih manisnya susu berpadu wanginya es Sirup Kurnia penghilang dahaga."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/GvfdZswn/ES-SIRUP-SUSU-KURNIA.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Es%20Sirup%20Susu%20Kurnia",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/mnr-008/",
+    "local_image_path": null
+  },
+  {
+    "id": "JUS-001",
+    "sku": "JUS-001",
+    "title": "Jeruk Peras",
+    "category": "Aneka Jus",
+    "description": "Kehangatan murni sari buah jeruk manis peras penyuplai vitamin C.",
+    "price_idr": 25000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Jeruk Peras",
+      "price_idr": 24000,
+      "description": "Kehangatan murni sari buah jeruk manis peras penyuplai vitamin C."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/6cvjzwyH/Jeruk-Peras-Anget.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Jeruk%20Peras%20Panas",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/jus-001/",
+    "local_image_path": null
+  },
+  {
+    "id": "JUS-002",
+    "sku": "JUS-002",
+    "title": "Jeruk Nipis",
+    "category": "Aneka Jus",
+    "description": "Minuman hangat perasan jeruk nipis alami pelega napas dan tenggorokan.",
+    "price_idr": 25000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Jeruk Nipis",
+      "price_idr": 24000,
+      "description": "Minuman hangat perasan jeruk nipis alami pelega napas dan tenggorokan."
+    },
+    "price_conflict": true,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Jeruk%20Nipis%20Panas",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/jus-002/",
+    "local_image_path": null
+  },
+  {
+    "id": "JUS-003",
+    "sku": "JUS-003",
+    "title": "Es Jeruk Peras",
+    "category": "Aneka Jus",
+    "description": "Manis asam dingin jeruk peras sejati yang siap membilas tuntas dahaga.",
+    "price_idr": 26000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Es Jeruk Peras",
+      "price_idr": 25000,
+      "description": "Manis asam dingin jeruk peras sejati yang siap membilas tuntas dahaga."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/PzzNtcP7/Es-Jeruk-Peras.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Es%20Jeruk%20Peras",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/jus-003/",
+    "local_image_path": null
+  },
+  {
+    "id": "JUS-004",
+    "sku": "JUS-004",
+    "title": "Es Jeruk Nipis",
+    "category": "Aneka Jus",
+    "description": "Sengatan kesegaran es jeruk nipis pelebur hawa panas di tenggorokan Anda.",
+    "price_idr": 26000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Es Jeruk Nipis",
+      "price_idr": 25000,
+      "description": "Sengatan kesegaran es jeruk nipis pelebur hawa panas di tenggorokan Anda."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/SXJkrv9X/Es-Jeruk-Nipis.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Es%20Jeruk%20Nipis",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/jus-004/",
+    "local_image_path": null
+  },
+  {
+    "id": "JUS-005",
+    "sku": "JUS-005",
+    "title": "Jus Alpukat",
+    "category": "Aneka Jus",
+    "description": "Jus buah alpukat kental yang creamy, lembut, mengeyangkan, nan manis.",
+    "price_idr": 29000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Jus Alpukat",
+      "price_idr": 28000,
+      "description": "Jus buah alpukat kental yang creamy, lembut, mengeyangkan, nan manis."
+    },
+    "price_conflict": true,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Jus%20Alpukat",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/jus-005/",
+    "local_image_path": null
+  },
+  {
+    "id": "JUS-006",
+    "sku": "JUS-006",
+    "title": "Jus Sirsak",
+    "category": "Aneka Jus",
+    "description": "Kentalnya jus sirsak berserat halus yang membawakan kesegaran tropis tiada tara.",
+    "price_idr": 26000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Jus Sirsak",
+      "price_idr": 25000,
+      "description": "Kentalnya jus sirsak berserat halus yang membawakan kesegaran tropis tiada tara."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/8L1tPjkj/Jus-Sirsak.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Jus%20Sirsak",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/jus-006/",
+    "local_image_path": null
+  },
+  {
+    "id": "JUS-007",
+    "sku": "JUS-007",
+    "title": "Jus Jambu",
+    "category": "Aneka Jus",
+    "description": "Olahan jus jambu biji merah pekat peningkat daya tahan tubuh bernutrisi.",
+    "price_idr": 26000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Jus Jambu",
+      "price_idr": 25000,
+      "description": "Olahan jus jambu biji merah pekat peningkat daya tahan tubuh bernutrisi."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/n8ZG74wy/Jus-Jambu.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Jus%20Jambu",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/jus-007/",
+    "local_image_path": null
+  },
+  {
+    "id": "JUS-008",
+    "sku": "JUS-008",
+    "title": "Jus Belimbing",
+    "category": "Aneka Jus",
+    "description": "Kesegaran jus belimbing manis berair yang unik menyapu rongga mulut Anda.",
+    "price_idr": 26000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Jus Belimbing",
+      "price_idr": 25000,
+      "description": "Kesegaran jus belimbing manis berair yang unik menyapu rongga mulut Anda."
+    },
+    "price_conflict": true,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/jus-008/",
+    "local_image_path": null
+  },
+  {
+    "id": "JUS-009",
+    "sku": "JUS-009",
+    "title": "Jus Buah Naga",
+    "category": "Aneka Jus",
+    "description": "Sari warna merah menggoda dari jus buah naga sehat pembawa kebaikan alami.",
+    "price_idr": 26000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Jus Buah Naga",
+      "price_idr": 25000,
+      "description": "Sari warna merah menggoda dari jus buah naga sehat pembawa kebaikan alami."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/HLBDR2qL/Jus-Buah-Naga.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/jus-009/",
+    "local_image_path": null
+  },
+  {
+    "id": "JUS-010",
+    "sku": "JUS-010",
+    "title": "Jus Semangka",
+    "category": "Aneka Jus",
+    "description": "Manis berairnya buah semangka merah yang dilumat segar penangkal haus.",
+    "price_idr": 26000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Jus Semangka",
+      "price_idr": 25000,
+      "description": "Manis berairnya buah semangka merah yang dilumat segar penangkal haus."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/qFNQTmNM/Jus-Semangka.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/jus-010/",
+    "local_image_path": null
+  },
+  {
+    "id": "JUS-011",
+    "sku": "JUS-011",
+    "title": "Jus Melon",
+    "category": "Aneka Jus",
+    "description": "Kesejukan sari jus melon hijau wangi yang menghapus lelah perjalanan Anda.",
+    "price_idr": 26000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Jus Melon",
+      "price_idr": 25000,
+      "description": "Kesejukan sari jus melon hijau wangi yang menghapus lelah perjalanan Anda."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/9mZBSKLF/Jus-Melon.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/jus-011/",
+    "local_image_path": null
+  },
+  {
+    "id": "JUS-012",
+    "sku": "JUS-012",
+    "title": "Jus Mangga",
+    "category": "Aneka Jus",
+    "description": "Keharuman jus mangga matang kental yang membawa ingatan musim berbuah manis.",
+    "price_idr": 26000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Jus Mangga",
+      "price_idr": 25000,
+      "description": "Keharuman jus mangga matang kental yang membawa ingatan musim berbuah manis."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/RGMYHnwy/Jus-Mangga.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/jus-012/",
+    "local_image_path": null
+  },
+  {
+    "id": "JUS-013",
+    "sku": "JUS-013",
+    "title": "Jus Pepaya + Lemon",
+    "category": "Aneka Jus",
+    "description": "Kombinasi menyehatkan jus pepaya lembut tersiram percikan asam lemon.",
+    "price_idr": 29000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Jus Pepaya + Lemon",
+      "price_idr": 28000,
+      "description": "Kombinasi menyehatkan jus pepaya lembut tersiram percikan asam lemon."
+    },
+    "price_conflict": true,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/jus-013/",
+    "local_image_path": null
+  },
+  {
+    "id": "JUS-014",
+    "sku": "JUS-014",
+    "title": "Jus Markisa + Soda",
+    "category": "Aneka Jus",
+    "description": "Bulir buah markisa asam manis membaur dengan letupan soda menggelitik segar.",
+    "price_idr": 29000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Jus Markisa + Soda",
+      "price_idr": 28000,
+      "description": "Bulir buah markisa asam manis membaur dengan letupan soda menggelitik segar."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/LzWXc18X/Jus-Markisa-Soda.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Es%20Markisa%20Soda",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/jus-014/",
+    "local_image_path": null
+  },
+  {
+    "id": "JUS-015",
+    "sku": "JUS-015",
+    "title": "Es Timun Serut",
+    "category": "Aneka Jus",
+    "description": "Kesegaran es timun khas pesisir yang siap menjadi pelepas dahaga paripurna.",
+    "price_idr": 25000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Es Timun Serut",
+      "price_idr": 24000,
+      "description": "Kesegaran es timun khas pesisir yang siap menjadi pelepas dahaga paripurna."
+    },
+    "price_conflict": true,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Es%20Timun%20Serut",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/jus-015/",
+    "local_image_path": null
+  },
+  {
+    "id": "JUS-016",
+    "sku": "JUS-016",
+    "title": "Es Timun Selasih",
+    "category": "Aneka Jus",
+    "description": "Serutan timun berpadu biji selasih dingin pembilas mulut usai santap berempah.",
+    "price_idr": 26000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Es Timun Selasih",
+      "price_idr": 25000,
+      "description": "Serutan timun berpadu biji selasih dingin pembilas mulut usai santap berempah."
+    },
+    "price_conflict": true,
+    "image_url": "https://i.ibb.co.com/JwSGF3GX/Es-Timun-Selasih.webp",
+    "image_status": "catalog_mapping_previous",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Es%20Timun%20Serut%20Selasih",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/jus-016/",
+    "local_image_path": null
+  },
+  {
+    "id": "JUS-017",
+    "sku": "JUS-017",
+    "title": "Es Timun Sirup Merah",
+    "category": "Aneka Jus",
+    "description": "Es timun klasik manis segar dengan tambahan keharuman sirup merah khas.",
+    "price_idr": 26000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Es Timun Sirup Merah",
+      "price_idr": 25000,
+      "description": "Es timun klasik manis segar dengan tambahan keharuman sirup merah khas."
+    },
+    "price_conflict": true,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/jus-017/",
+    "local_image_path": null
+  },
+  {
+    "id": "JUS-018",
+    "sku": "JUS-018",
+    "title": "Es Timun Nata De Coco",
+    "category": "Aneka Jus",
+    "description": "Sensasi kunyah nata de coco kenyal di dalam kesegaran segelas es timun.",
+    "price_idr": 26000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Es Timun Nata De Coco",
+      "price_idr": 25000,
+      "description": "Sensasi kunyah nata de coco kenyal di dalam kesegaran segelas es timun."
+    },
+    "price_conflict": true,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Es%20Timun%20Nata%20De%20Coco",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/jus-018/",
+    "local_image_path": null
+  },
+  {
+    "id": "EXT-001",
+    "sku": "EXT-001",
+    "title": "Acar Bawang",
+    "category": "Extra",
+    "description": "Irisan acar bawang merah segar pengimbang sempurna hidangan rempah medok Anda.",
+    "price_idr": 6000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Acar Bawang",
+      "price_idr": 6000,
+      "description": "Irisan acar bawang merah segar pengimbang sempurna hidangan rempah medok Anda."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ext-001/",
+    "local_image_path": null
+  },
+  {
+    "id": "EXT-002",
+    "sku": "EXT-002",
+    "title": "Acar Nanas",
+    "category": "Extra",
+    "description": "Manis asamnya potongan acar nanas pemecah rasa berat hidangan berdaging.",
+    "price_idr": 8000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Acar Nanas",
+      "price_idr": 8000,
+      "description": "Manis asamnya potongan acar nanas pemecah rasa berat hidangan berdaging."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ext-002/",
+    "local_image_path": null
+  },
+  {
+    "id": "EXT-003",
+    "sku": "EXT-003",
+    "title": "Susu Kental",
+    "category": "Extra",
+    "description": "Tambahan porsi susu kental manis pelengkap selera rasa pada minuman/roti.",
+    "price_idr": 6000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Susu Kental",
+      "price_idr": 6000,
+      "description": "Tambahan porsi susu kental manis pelengkap selera rasa pada minuman/roti."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ext-003/",
+    "local_image_path": null
+  },
+  {
+    "id": "EXT-004",
+    "sku": "EXT-004",
+    "title": "Keju",
+    "category": "Extra",
+    "description": "Ekstra parutan keju gurih melimpah untuk menaikkan kenikmatan makanan Anda.",
+    "price_idr": 6000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Keju",
+      "price_idr": 6000,
+      "description": "Ekstra parutan keju gurih melimpah untuk menaikkan kenikmatan makanan Anda."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ext-004/",
+    "local_image_path": null
+  },
+  {
+    "id": "EXT-005",
+    "sku": "EXT-005",
+    "title": "Nasi Putih",
+    "category": "Extra",
+    "description": "Sepiring nasi putih mengepul hangat perekat segala lauk pauk istimewa kami.",
+    "price_idr": 6000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Nasi Putih",
+      "price_idr": 6000,
+      "description": "Sepiring nasi putih mengepul hangat perekat segala lauk pauk istimewa kami."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE#:~:text=Nasi%20Putih",
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ext-005/",
+    "local_image_path": null
+  },
+  {
+    "id": "EXT-006",
+    "sku": "EXT-006",
+    "title": "Kacang",
+    "category": "Extra",
+    "description": "Taburan kacang renyah pemberi tekstur menyenangkan di setiap kunyahan.",
+    "price_idr": 6000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Kacang",
+      "price_idr": 6000,
+      "description": "Taburan kacang renyah pemberi tekstur menyenangkan di setiap kunyahan."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ext-006/",
+    "local_image_path": null
+  },
+  {
+    "id": "EXT-007",
+    "sku": "EXT-007",
+    "title": "Kerupuk",
+    "category": "Extra",
+    "description": "Kepingan kerupuk garing pelengkap wajib yang selalu dicari saat bersantap.",
+    "price_idr": 4000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Kerupuk",
+      "price_idr": 4000,
+      "description": "Kepingan kerupuk garing pelengkap wajib yang selalu dicari saat bersantap."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ext-007/",
+    "local_image_path": null
+  },
+  {
+    "id": "EXT-008",
+    "sku": "EXT-008",
+    "title": "Kerupuk Emping",
+    "category": "Extra",
+    "description": "Pahit gurihnya emping melinjo tradisional penyempurna hidangan berkuah/goreng.",
+    "price_idr": 11000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Kerupuk Emping",
+      "price_idr": 11000,
+      "description": "Pahit gurihnya emping melinjo tradisional penyempurna hidangan berkuah/goreng."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ext-008/",
+    "local_image_path": null
+  },
+  {
+    "id": "EXT-009",
+    "sku": "EXT-009",
+    "title": "Es Batu",
+    "category": "Extra",
+    "description": "Tambahan bongkahan es batu penyejuk setiap sajian minuman manis Anda.",
+    "price_idr": 4000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Es Batu",
+      "price_idr": 4000,
+      "description": "Tambahan bongkahan es batu penyejuk setiap sajian minuman manis Anda."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ext-009/",
+    "local_image_path": null
+  },
+  {
+    "id": "EXT-010",
+    "sku": "EXT-010",
+    "title": "Kuah Kari",
+    "category": "Extra",
+    "description": "Semangkuk kecil kuah kari pekat kaya rempah pencelup roti atau tambahan nasi.",
+    "price_idr": 11000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Kuah Kari",
+      "price_idr": 11000,
+      "description": "Semangkuk kecil kuah kari pekat kaya rempah pencelup roti atau tambahan nasi."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ext-010/",
+    "local_image_path": null
+  },
+  {
+    "id": "EXT-011",
+    "sku": "EXT-011",
+    "title": "Timun",
+    "category": "Extra",
+    "description": "Potongan timun segar pembilas dan penyegar lidah usai suapan bumbu pekat.",
+    "price_idr": 4000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Timun",
+      "price_idr": 4000,
+      "description": "Potongan timun segar pembilas dan penyegar lidah usai suapan bumbu pekat."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ext-011/",
+    "local_image_path": null
+  },
+  {
+    "id": "EXT-012",
+    "sku": "EXT-012",
+    "title": "Sambal Ganja",
+    "category": "Extra",
+    "description": "Sambal ikonik khas Aceh bumbu belimbing wuluh (tanpa ganja sungguhan) yang asik.",
+    "price_idr": 11000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Sambal Ganja",
+      "price_idr": 11000,
+      "description": "Sambal ikonik khas Aceh bumbu belimbing wuluh (tanpa ganja sungguhan) yang asik."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ext-012/",
+    "local_image_path": null
+  },
+  {
+    "id": "EXT-013",
+    "sku": "EXT-013",
+    "title": "Sambal Kecap",
+    "category": "Extra",
+    "description": "Racikan cabai dan kecap manis pendongkrak rasa pedas gurih panggangan.",
+    "price_idr": 6000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Sambal Kecap",
+      "price_idr": 6000,
+      "description": "Racikan cabai dan kecap manis pendongkrak rasa pedas gurih panggangan."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ext-013/",
+    "local_image_path": null
+  },
+  {
+    "id": "EXT-014",
+    "sku": "EXT-014",
+    "title": "Sambal Geprek",
+    "category": "Extra",
+    "description": "Ulekan sambal bawang pedas menohok penantang sejati penyuka rasa menggigit.",
+    "price_idr": 9000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Sambal Geprek",
+      "price_idr": 9000,
+      "description": "Ulekan sambal bawang pedas menohok penantang sejati penyuka rasa menggigit."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ext-014/",
+    "local_image_path": null
+  },
+  {
+    "id": "EXT-015",
+    "sku": "EXT-015",
+    "title": "Telur Balado",
+    "category": "Extra",
+    "description": "Satu butir telur rebus berselimut bumbu balado pedas manis pendamping lauk.",
+    "price_idr": 8000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Telur Balado",
+      "price_idr": 8000,
+      "description": "Satu butir telur rebus berselimut bumbu balado pedas manis pendamping lauk."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ext-015/",
+    "local_image_path": null
+  },
+  {
+    "id": "EXT-016",
+    "sku": "EXT-016",
+    "title": "Telur Mata Sapi",
+    "category": "Extra",
+    "description": "Telur ceplok pinggir garing penyempurna tampilan dan protein sepiring nasi goreng.",
+    "price_idr": 6000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Telur Mata Sapi",
+      "price_idr": 6000,
+      "description": "Telur ceplok pinggir garing penyempurna tampilan dan protein sepiring nasi goreng."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ext-016/",
+    "local_image_path": null
+  },
+  {
+    "id": "EXT-017",
+    "sku": "EXT-017",
+    "title": "Telur Dadar",
+    "category": "Extra",
+    "description": "Kocokan telur goreng lebar nan gurih, penambah nikmat menyantap aneka mie.",
+    "price_idr": 7000,
+    "currency": "IDR",
+    "price_basis": "catalog_july_2026_excluding_tax",
+    "source_pdf_june_2026": {
+      "name": "Telur Dadar",
+      "price_idr": 7000,
+      "description": "Kocokan telur goreng lebar nan gurih, penambah nikmat menyantap aneka mie."
+    },
+    "price_conflict": false,
+    "image_url": null,
+    "image_status": "missing",
+    "grabfood_menu_anchor": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "catalog_listed",
+    "detail_path": "products/ext-017/",
+    "local_image_path": null
+  }
+]

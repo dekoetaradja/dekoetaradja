@@ -1,0 +1,163 @@
+[
+  {
+    "id": "MKA-004",
+    "sku": "MKA-004",
+    "title": "Kari Ayam Kampung",
+    "category": "Masakan Khas Aceh",
+    "description": "Kehangatan kari bersantan kental membalut potongan ayam kampung yang lezat.",
+    "price_idr": 40000,
+    "currency": "IDR",
+    "price_basis": "sku_pdf_june_2026",
+    "source_pdf_june_2026": {
+      "name": "Kari Ayam Kampung",
+      "price_idr": 40000,
+      "description": "Kehangatan kari bersantan kental membalut potongan ayam kampung yang lezat."
+    },
+    "image_url": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "needs_confirmation",
+    "detail_path": null
+  },
+  {
+    "id": "MKA-006",
+    "sku": "MKA-006",
+    "title": "Bebek Panggang 1 Potong (Paha/Dada)",
+    "category": "Masakan Khas Aceh",
+    "description": "Sepotong bebek panggang dengan bumbu resap paripurna yang sangat nikmat.",
+    "price_idr": 45000,
+    "currency": "IDR",
+    "price_basis": "sku_pdf_june_2026",
+    "source_pdf_june_2026": {
+      "name": "Bebek Panggang 1 Potong (Paha/Dad",
+      "price_idr": 45000,
+      "description": "Sepotong bebek panggang dengan bumbu resap paripurna yang sangat nikmat."
+    },
+    "image_url": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "needs_confirmation",
+    "detail_path": null
+  },
+  {
+    "id": "MKA-007",
+    "sku": "MKA-007",
+    "title": "Bebek Panggang 1/2 Ekor",
+    "category": "Masakan Khas Aceh",
+    "description": "Setengah ekor bebek panggang untuk berbagi kehangatan bersama orang terkasih.",
+    "price_idr": 85000,
+    "currency": "IDR",
+    "price_basis": "sku_pdf_june_2026",
+    "source_pdf_june_2026": {
+      "name": "Bebek Panggang 1/2 Ekor",
+      "price_idr": 85000,
+      "description": "Setengah ekor bebek panggang untuk berbagi kehangatan bersama orang terkasih."
+    },
+    "image_url": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "needs_confirmation",
+    "detail_path": null
+  },
+  {
+    "id": "MKA-008",
+    "sku": "MKA-008",
+    "title": "Bebek Panggang 1 Ekor",
+    "category": "Masakan Khas Aceh",
+    "description": "Porsi satu ekor bebek panggang utuh yang meriah untuk perayaan Anda di meja.",
+    "price_idr": 155000,
+    "currency": "IDR",
+    "price_basis": "sku_pdf_june_2026",
+    "source_pdf_june_2026": {
+      "name": "Bebek Panggang 1 Ekor",
+      "price_idr": 155000,
+      "description": "Porsi satu ekor bebek panggang utuh yang meriah untuk perayaan Anda di meja."
+    },
+    "image_url": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "needs_confirmation",
+    "detail_path": null
+  },
+  {
+    "id": "KDP-008",
+    "sku": "KDP-008",
+    "title": "Pisang Bakar Coklat",
+    "category": "Kudapan",
+    "description": "Pisang bakar manis dengan taburan cokelat lezat.",
+    "price_idr": 22000,
+    "currency": "IDR",
+    "price_basis": "sku_pdf_june_2026",
+    "source_pdf_june_2026": {
+      "name": "Pisang Bakar Coklat",
+      "price_idr": 22000,
+      "description": "Pisang bakar manis dengan taburan cokelat lezat."
+    },
+    "image_url": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "needs_confirmation",
+    "detail_path": null
+  },
+  {
+    "id": "KDP-009",
+    "sku": "KDP-009",
+    "title": "Pisang Bakar Keju",
+    "category": "Kudapan",
+    "description": "Pisang bakar hangat dengan taburan keju gurih melimpah.",
+    "price_idr": 22000,
+    "currency": "IDR",
+    "price_basis": "sku_pdf_june_2026",
+    "source_pdf_june_2026": {
+      "name": "Pisang Bakar Keju",
+      "price_idr": 22000,
+      "description": "Pisang bakar hangat dengan taburan keju gurih melimpah."
+    },
+    "image_url": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "needs_confirmation",
+    "detail_path": null
+  },
+  {
+    "id": "KDP-010",
+    "sku": "KDP-010",
+    "title": "Pisang Bakar Coklat Keju",
+    "category": "Kudapan",
+    "description": "Perpaduan pisang bakar dengan cokelat dan keju yang menggugah selera.",
+    "price_idr": 25000,
+    "currency": "IDR",
+    "price_basis": "sku_pdf_june_2026",
+    "source_pdf_june_2026": {
+      "name": "Pisang Bakar Coklat Keju",
+      "price_idr": 25000,
+      "description": "Perpaduan pisang bakar dengan cokelat dan keju yang menggugah selera."
+    },
+    "image_url": null,
+    "availability": null,
+    "branch_availability": {
+      "cinere": null,
+      "rs-pon": null
+    },
+    "status": "needs_confirmation",
+    "detail_path": null
+  }
+]

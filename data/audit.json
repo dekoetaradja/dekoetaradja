@@ -1,0 +1,571 @@
+{
+  "catalog_count": 189,
+  "categories": 21,
+  "confirmed_sku_count": 187,
+  "products_with_photo": 132,
+  "products_with_grabfood_anchor": 134,
+  "price_conflicts": [
+    {
+      "sku": "MKA-001",
+      "title": "Ayam Tangkap",
+      "price_july": 55000,
+      "price_june": 52000
+    },
+    {
+      "sku": "MKA-002",
+      "title": "Kari Kambing",
+      "price_july": 60000,
+      "price_june": 57000
+    },
+    {
+      "sku": "MKA-009",
+      "title": "Kuah Beulangong",
+      "price_july": 55000,
+      "price_june": 45000
+    },
+    {
+      "sku": "TEH-001",
+      "title": "Teh Tarik Panas",
+      "price_july": 25000,
+      "price_june": 24000
+    },
+    {
+      "sku": "TEH-002",
+      "title": "Teh Tarik Green Tea Panas",
+      "price_july": 25000,
+      "price_june": 24000
+    },
+    {
+      "sku": "TEH-003",
+      "title": "Es Teh Tarik",
+      "price_july": 28000,
+      "price_june": 27000
+    },
+    {
+      "sku": "TEH-004",
+      "title": "Es Teh Tarik Green Tea",
+      "price_july": 28000,
+      "price_june": 27000
+    },
+    {
+      "sku": "TEH-005",
+      "title": "Es Teh Tarik Cincau",
+      "price_july": 31000,
+      "price_june": 30000
+    },
+    {
+      "sku": "TEH-006",
+      "title": "Es Teh Tarik Green Tea Cincau",
+      "price_july": 31000,
+      "price_june": 30000
+    },
+    {
+      "sku": "TEH-007",
+      "title": "Teh Tawar Panas",
+      "price_july": 7000,
+      "price_june": 6000
+    },
+    {
+      "sku": "TEH-008",
+      "title": "Teh Manis Panas",
+      "price_july": 13000,
+      "price_june": 12000
+    },
+    {
+      "sku": "TEH-009",
+      "title": "Es Teh Tawar",
+      "price_july": 13000,
+      "price_june": 12000
+    },
+    {
+      "sku": "TEH-010",
+      "title": "Es Teh Manis",
+      "price_july": 16000,
+      "price_june": 18000
+    },
+    {
+      "sku": "TEH-011",
+      "title": "Es Lemon Tea",
+      "price_july": 25000,
+      "price_june": 24000
+    },
+    {
+      "sku": "TEH-012",
+      "title": "Es Teh Hijau Tawar",
+      "price_july": 13000,
+      "price_june": 12000
+    },
+    {
+      "sku": "TEH-013",
+      "title": "Es Teh Hijau Manis",
+      "price_july": 16000,
+      "price_june": 18000
+    },
+    {
+      "sku": "TEH-014",
+      "title": "Teh Hijau Manis Panas",
+      "price_july": 13000,
+      "price_june": 12000
+    },
+    {
+      "sku": "TEH-015",
+      "title": "Teh Hijau Tawar Panas",
+      "price_july": 7000,
+      "price_june": 6000
+    },
+    {
+      "sku": "TEH-016",
+      "title": "Teh Telur Kocok",
+      "price_july": 23000,
+      "price_june": 22000
+    },
+    {
+      "sku": "TEH-017",
+      "title": "Lemon Tea Panas",
+      "price_july": 23000,
+      "price_june": 22000
+    },
+    {
+      "sku": "KOP-001",
+      "title": "Kopi Khop",
+      "price_july": 30000,
+      "price_june": 29000
+    },
+    {
+      "sku": "KOP-002",
+      "title": "Kopi Itam",
+      "price_july": 21000,
+      "price_june": 20000
+    },
+    {
+      "sku": "KOP-003",
+      "title": "Kopi Pancung",
+      "price_july": 15000,
+      "price_june": 14000
+    },
+    {
+      "sku": "KOP-004",
+      "title": "Kopi Sanger",
+      "price_july": 24000,
+      "price_june": 23000
+    },
+    {
+      "sku": "KOP-005",
+      "title": "Kopi Susu",
+      "price_july": 24000,
+      "price_june": 23000
+    },
+    {
+      "sku": "KOP-006",
+      "title": "Es Kopi Sanger",
+      "price_july": 27000,
+      "price_june": 26000
+    },
+    {
+      "sku": "KOP-007",
+      "title": "Es Kopi Susu",
+      "price_july": 27000,
+      "price_june": 26000
+    },
+    {
+      "sku": "KOP-008",
+      "title": "Es Kopi Susu Gula Aren",
+      "price_july": 27000,
+      "price_june": 26000
+    },
+    {
+      "sku": "KOP-009",
+      "title": "Es Kopi Lemon Soda",
+      "price_july": 30000,
+      "price_june": 29000
+    },
+    {
+      "sku": "KOP-010",
+      "title": "Kopi Susu Gula Aren",
+      "price_july": 24000,
+      "price_june": 23000
+    },
+    {
+      "sku": "KOP-011",
+      "title": "Kopi Telur Kocok",
+      "price_july": 27000,
+      "price_june": 26000
+    },
+    {
+      "sku": "KOP-012",
+      "title": "Telur 1/2 Matang",
+      "price_july": 23000,
+      "price_june": 22000
+    },
+    {
+      "sku": "MNR-003",
+      "title": "Coklat Susu Panas",
+      "price_july": 24000,
+      "price_june": 23000
+    },
+    {
+      "sku": "MNR-004",
+      "title": "Es Coklat Susu",
+      "price_july": 27000,
+      "price_june": 26000
+    },
+    {
+      "sku": "MNR-005",
+      "title": "Es Susu Soda",
+      "price_july": 27000,
+      "price_june": 26000
+    },
+    {
+      "sku": "MNR-006",
+      "title": "Es Soda Gembira",
+      "price_july": 30000,
+      "price_june": 29000
+    },
+    {
+      "sku": "MNR-007",
+      "title": "Es Sirup Kurnia",
+      "price_july": 19000,
+      "price_june": 18000
+    },
+    {
+      "sku": "MNR-008",
+      "title": "Es Sirup Susu Kurnia",
+      "price_july": 24000,
+      "price_june": 23000
+    },
+    {
+      "sku": "JUS-001",
+      "title": "Jeruk Peras",
+      "price_july": 25000,
+      "price_june": 24000
+    },
+    {
+      "sku": "JUS-002",
+      "title": "Jeruk Nipis",
+      "price_july": 25000,
+      "price_june": 24000
+    },
+    {
+      "sku": "JUS-003",
+      "title": "Es Jeruk Peras",
+      "price_july": 26000,
+      "price_june": 25000
+    },
+    {
+      "sku": "JUS-004",
+      "title": "Es Jeruk Nipis",
+      "price_july": 26000,
+      "price_june": 25000
+    },
+    {
+      "sku": "JUS-005",
+      "title": "Jus Alpukat",
+      "price_july": 29000,
+      "price_june": 28000
+    },
+    {
+      "sku": "JUS-006",
+      "title": "Jus Sirsak",
+      "price_july": 26000,
+      "price_june": 25000
+    },
+    {
+      "sku": "JUS-007",
+      "title": "Jus Jambu",
+      "price_july": 26000,
+      "price_june": 25000
+    },
+    {
+      "sku": "JUS-008",
+      "title": "Jus Belimbing",
+      "price_july": 26000,
+      "price_june": 25000
+    },
+    {
+      "sku": "JUS-009",
+      "title": "Jus Buah Naga",
+      "price_july": 26000,
+      "price_june": 25000
+    },
+    {
+      "sku": "JUS-010",
+      "title": "Jus Semangka",
+      "price_july": 26000,
+      "price_june": 25000
+    },
+    {
+      "sku": "JUS-011",
+      "title": "Jus Melon",
+      "price_july": 26000,
+      "price_june": 25000
+    },
+    {
+      "sku": "JUS-012",
+      "title": "Jus Mangga",
+      "price_july": 26000,
+      "price_june": 25000
+    },
+    {
+      "sku": "JUS-013",
+      "title": "Jus Pepaya + Lemon",
+      "price_july": 29000,
+      "price_june": 28000
+    },
+    {
+      "sku": "JUS-014",
+      "title": "Jus Markisa + Soda",
+      "price_july": 29000,
+      "price_june": 28000
+    },
+    {
+      "sku": "JUS-015",
+      "title": "Es Timun Serut",
+      "price_july": 25000,
+      "price_june": 24000
+    },
+    {
+      "sku": "JUS-016",
+      "title": "Es Timun Selasih",
+      "price_july": 26000,
+      "price_june": 25000
+    },
+    {
+      "sku": "JUS-017",
+      "title": "Es Timun Sirup Merah",
+      "price_july": 26000,
+      "price_june": 25000
+    },
+    {
+      "sku": "JUS-018",
+      "title": "Es Timun Nata De Coco",
+      "price_july": 26000,
+      "price_june": 25000
+    }
+  ],
+  "pending_products": [
+    {
+      "id": "MKA-004",
+      "sku": "MKA-004",
+      "title": "Kari Ayam Kampung",
+      "category": "Masakan Khas Aceh",
+      "description": "Kehangatan kari bersantan kental membalut potongan ayam kampung yang lezat.",
+      "price_idr": 40000,
+      "currency": "IDR",
+      "price_basis": "sku_pdf_june_2026",
+      "source_pdf_june_2026": {
+        "name": "Kari Ayam Kampung",
+        "price_idr": 40000,
+        "description": "Kehangatan kari bersantan kental membalut potongan ayam kampung yang lezat."
+      },
+      "image_url": null,
+      "availability": null,
+      "branch_availability": {
+        "cinere": null,
+        "rs-pon": null
+      },
+      "status": "needs_confirmation",
+      "detail_path": null
+    },
+    {
+      "id": "MKA-006",
+      "sku": "MKA-006",
+      "title": "Bebek Panggang 1 Potong (Paha/Dada)",
+      "category": "Masakan Khas Aceh",
+      "description": "Sepotong bebek panggang dengan bumbu resap paripurna yang sangat nikmat.",
+      "price_idr": 45000,
+      "currency": "IDR",
+      "price_basis": "sku_pdf_june_2026",
+      "source_pdf_june_2026": {
+        "name": "Bebek Panggang 1 Potong (Paha/Dad",
+        "price_idr": 45000,
+        "description": "Sepotong bebek panggang dengan bumbu resap paripurna yang sangat nikmat."
+      },
+      "image_url": null,
+      "availability": null,
+      "branch_availability": {
+        "cinere": null,
+        "rs-pon": null
+      },
+      "status": "needs_confirmation",
+      "detail_path": null
+    },
+    {
+      "id": "MKA-007",
+      "sku": "MKA-007",
+      "title": "Bebek Panggang 1/2 Ekor",
+      "category": "Masakan Khas Aceh",
+      "description": "Setengah ekor bebek panggang untuk berbagi kehangatan bersama orang terkasih.",
+      "price_idr": 85000,
+      "currency": "IDR",
+      "price_basis": "sku_pdf_june_2026",
+      "source_pdf_june_2026": {
+        "name": "Bebek Panggang 1/2 Ekor",
+        "price_idr": 85000,
+        "description": "Setengah ekor bebek panggang untuk berbagi kehangatan bersama orang terkasih."
+      },
+      "image_url": null,
+      "availability": null,
+      "branch_availability": {
+        "cinere": null,
+        "rs-pon": null
+      },
+      "status": "needs_confirmation",
+      "detail_path": null
+    },
+    {
+      "id": "MKA-008",
+      "sku": "MKA-008",
+      "title": "Bebek Panggang 1 Ekor",
+      "category": "Masakan Khas Aceh",
+      "description": "Porsi satu ekor bebek panggang utuh yang meriah untuk perayaan Anda di meja.",
+      "price_idr": 155000,
+      "currency": "IDR",
+      "price_basis": "sku_pdf_june_2026",
+      "source_pdf_june_2026": {
+        "name": "Bebek Panggang 1 Ekor",
+        "price_idr": 155000,
+        "description": "Porsi satu ekor bebek panggang utuh yang meriah untuk perayaan Anda di meja."
+      },
+      "image_url": null,
+      "availability": null,
+      "branch_availability": {
+        "cinere": null,
+        "rs-pon": null
+      },
+      "status": "needs_confirmation",
+      "detail_path": null
+    },
+    {
+      "id": "KDP-008",
+      "sku": "KDP-008",
+      "title": "Pisang Bakar Coklat",
+      "category": "Kudapan",
+      "description": "Pisang bakar manis dengan taburan cokelat lezat.",
+      "price_idr": 22000,
+      "currency": "IDR",
+      "price_basis": "sku_pdf_june_2026",
+      "source_pdf_june_2026": {
+        "name": "Pisang Bakar Coklat",
+        "price_idr": 22000,
+        "description": "Pisang bakar manis dengan taburan cokelat lezat."
+      },
+      "image_url": null,
+      "availability": null,
+      "branch_availability": {
+        "cinere": null,
+        "rs-pon": null
+      },
+      "status": "needs_confirmation",
+      "detail_path": null
+    },
+    {
+      "id": "KDP-009",
+      "sku": "KDP-009",
+      "title": "Pisang Bakar Keju",
+      "category": "Kudapan",
+      "description": "Pisang bakar hangat dengan taburan keju gurih melimpah.",
+      "price_idr": 22000,
+      "currency": "IDR",
+      "price_basis": "sku_pdf_june_2026",
+      "source_pdf_june_2026": {
+        "name": "Pisang Bakar Keju",
+        "price_idr": 22000,
+        "description": "Pisang bakar hangat dengan taburan keju gurih melimpah."
+      },
+      "image_url": null,
+      "availability": null,
+      "branch_availability": {
+        "cinere": null,
+        "rs-pon": null
+      },
+      "status": "needs_confirmation",
+      "detail_path": null
+    },
+    {
+      "id": "KDP-010",
+      "sku": "KDP-010",
+      "title": "Pisang Bakar Coklat Keju",
+      "category": "Kudapan",
+      "description": "Perpaduan pisang bakar dengan cokelat dan keju yang menggugah selera.",
+      "price_idr": 25000,
+      "currency": "IDR",
+      "price_basis": "sku_pdf_june_2026",
+      "source_pdf_june_2026": {
+        "name": "Pisang Bakar Coklat Keju",
+        "price_idr": 25000,
+        "description": "Perpaduan pisang bakar dengan cokelat dan keju yang menggugah selera."
+      },
+      "image_url": null,
+      "availability": null,
+      "branch_availability": {
+        "cinere": null,
+        "rs-pon": null
+      },
+      "status": "needs_confirmation",
+      "detail_path": null
+    }
+  ],
+  "missing_photos": [
+    "NGA-001",
+    "NGA-002",
+    "NGA-003",
+    "NGA-004",
+    "NGA-006",
+    "NGH-002",
+    "KDP-002",
+    "KDP-003",
+    "KDP-004",
+    "KDP-005",
+    "RTB-003",
+    "RTB-004",
+    "RTB-006",
+    "RTC-006",
+    "RTC-007",
+    "RTC-010",
+    "GLG-001",
+    "GLG-002",
+    "GLG-003",
+    "GLG-004",
+    "GLG-005",
+    "GLG-006",
+    "GLG-007",
+    "GLG-008",
+    "GLG-009",
+    "TEH-007",
+    "TEH-009",
+    "TEH-012",
+    "TEH-015",
+    "KOP-001",
+    "KOP-006",
+    "MNR-001",
+    "MNR-002",
+    "JUS-002",
+    "JUS-005",
+    "JUS-008",
+    "JUS-013",
+    "JUS-015",
+    "JUS-017",
+    "JUS-018",
+    "EXT-001",
+    "EXT-002",
+    "EXT-003",
+    "EXT-004",
+    "EXT-005",
+    "EXT-006",
+    "EXT-007",
+    "EXT-008",
+    "EXT-009",
+    "EXT-010",
+    "EXT-011",
+    "EXT-012",
+    "EXT-013",
+    "EXT-014",
+    "EXT-015",
+    "EXT-016",
+    "EXT-017"
+  ],
+  "missing_skus": [
+    "DKR-11-006",
+    "DKR-11-007"
+  ]
+}

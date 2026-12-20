@@ -1,0 +1,59 @@
+{
+  "name": "De Koeta Radja",
+  "tagline": "Masakan Aceh",
+  "linktree": "https://linktr.ee/dekoetaradja",
+  "profile_image_url": "https://ugc.production.linktr.ee/BI7zKpMYQLKvBOjqoX9A_wI1wwMy4WBMvIiPV",
+  "colors": {
+    "cream": "#F6E9D3",
+    "terracotta": "#9F4939",
+    "dark_green": "#1F4035"
+  },
+  "email": "dekoetaraja@gmail.com",
+  "call_center": "https://wa.me/62818177796",
+  "e_menu": "https://drive.google.com/file/d/1ZHOxGpcGbv633UhoilAGT86y20bqbjnd/view?usp=sharing",
+  "review_url": "https://g.page/r/CfjdH0p4m7SMEAE/review",
+  "socials": {
+    "instagram": "https://instagram.com/de_koetaradja",
+    "facebook": "https://www.facebook.com/profile.php?id=100084293220266",
+    "tiktok": "https://www.tiktok.com/@dekoetaradjacinere"
+  },
+  "branches": [
+    {
+      "id": "cinere",
+      "name": "De Koeta Radja - Cinere",
+      "address": "Blk. F No.1, Cinere, Kec. Cinere, Kota Depok, Jawa Barat 16514, Indonesia",
+      "map_url": "https://goo.gl/maps/V1f5ic1qydbDhcQ26",
+      "place_id": "ChIJvaRGUHXvaS4R-N0fSnibtIw",
+      "whatsapp": "https://api.whatsapp.com/send?phone=6285287420948&text=Halo%20De%20Koeta%20Radja%20Cinere,%20bisa%20order?",
+      "phone": "+62 852-8742-0948",
+      "online_food": {
+        "gofood": "https://gofood.link/a/EFdnov3",
+        "grabfood": "https://food.grab.com/id/id/restaurant/de-koeta-radja-cinere-delivery/6-C3UBGCNARB42UE",
+        "shopeefood": "https://shopee.co.id/universal-link/now-food/shop/20803577?deep_and_deferred=1&shareChannel=copy_link"
+      },
+      "hours": null
+    },
+    {
+      "id": "rs-pon",
+      "name": "De Koeta Radja - RS PON",
+      "address": "Jl. Letjen M.T. Haryono No.Kav.11, RT.1/RW.6, Cawang, Kec. Kramat jati, Kota Jakarta Timur, Daerah Khusus Ibukota Jakarta 13630, Indonesia",
+      "map_url": "https://www.google.com/maps/place/?q=place_id:ChIJEyXIrgjzaS4RHvyAyKklq0E",
+      "place_id": "ChIJEyXIrgjzaS4RHvyAyKklq0E",
+      "whatsapp": "https://api.whatsapp.com/send?phone=6281514123295&text=Halo%20De%20Koeta%20Radja%20RS%20PON,%20bisa%20order?",
+      "phone": "+62 815-1412-3295",
+      "online_food": {},
+      "hours": null,
+      "location_note": "Titik Maps adalah RS PON; lokasi gerai di dalam rumah sakit belum dikonfirmasi."
+    }
+  ],
+  "promotion_archive": [
+    {
+      "title": "20% ALL ITEM",
+      "status": "needs_confirmation",
+      "url": "https://bit.ly/orderwhatsapp-dkr",
+      "note": "Promosi tercantum di Linktree, masa berlaku dan cabang belum terverifikasi."
+    }
+  ],
+  "source_url": "https://linktr.ee/dekoetaradja",
+  "retrieved_date": "2026-12-20"
+}
